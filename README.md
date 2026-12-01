@@ -26,9 +26,9 @@ da linha de corte, por isso um corte ligeiramente torto não estraga o cartão.
 
 | Ficheiro | O que é |
 |---|---|
-| `out/pdf/little-world-cards-print.pdf` | **Ficheiro principal de impressão.** A4, 9 cartões por página, marcas de corte e o verso de cada baralho. |
+| `cartoes-para-imprimir.pdf` | **Ficheiro principal de impressão.** A4, 6 cartões por página em tamanho real, marcas de corte e o verso de cada baralho. |
 | `out/pdf/how-to-play-5-languages.pdf` | Jogos e instruções de impressão, uma página por língua (português primeiro). |
-| `out/folha-animals-A4.png` | Baralho dos animais numa folha A4 (20 cartões + verso). |
+| `out/folha-animals-A4.png` | Pré-visualização do baralho dos animais numa folha A4 (não usar para imprimir). |
 | `out/folha-colors-A4.png` | Baralho das cores numa folha A4. |
 | `out/folha-numbers-A4.png` | Baralho dos números numa folha A4. |
 | `out/png/<cartão>.png` | Cada cartão isolado, 300 dpi (839 × 839 px). |
@@ -37,7 +37,7 @@ da linha de corte, por isso um corte ligeiramente torto não estraga o cartão.
 
 ## Imprimir e plastificar
 
-1. Imprimir a **100% / tamanho real** — nunca "ajustar à página".
+1. Imprimir a **100% / tamanho real** — nunca "ajustar à página". O PDF tem 2 colunas × 3 filas porque 3 colunas não caberiam nos 210 mm do A4 em tamanho real.
 2. Papel de 200–250 g/m², se a impressora permitir.
 3. Cortar na **linha tracejada**.
 4. Deixar 2 mm de margem e arredondar os cantos (furador de cantos) **antes** de plastificar.
