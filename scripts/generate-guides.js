@@ -31,7 +31,7 @@ const GUIDES = {
   },
   pt: {
     title: 'Como jogar',
-    subtitle: 'Jogos para 2 a 6 jogadores, dos 3 aos 7 anos. Dois minutos a preparar, horas de diversão.',
+    subtitle: 'Jogos para 2 a 6 jogadores, dos 3 aos 7 anos. O português é a língua principal do cartão; as outras quatro são para aprender.',
     sections: [
       ['1. Diz o nome', 'Mostra um cartão. Diz o nome em português e depois nas cinco línguas: Cão, Dog, Perro, Chien, Hund. Um ponto por cada língua.'],
       ['2. Caça às cores', 'Espalha os cartões das cores. Diz uma cor e a primeira criança que tocar no cartão certo fica com ele.'],
@@ -83,6 +83,9 @@ const GUIDES = {
   },
 };
 
+// Portuguese page first: it is the primary language of the deck.
+const ORDERED = { pt: GUIDES.pt, ...GUIDES };
+
 // --- text wrapping ----------------------------------------------------------
 // Width estimate for resvg text: average glyph advance ~0.52em for Inter.
 function wrap(text, fontPx, maxWidth) {
@@ -125,7 +128,6 @@ function renderGuide(lang, data) {
       y += 52;
     });
     y += 62;
-    if (i < 5) parts.push(line(M, M + 130, y - 26, '#EADFF4'));
   });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
@@ -142,7 +144,7 @@ function renderGuide(lang, data) {
 
 // --- write files ------------------------------------------------------------
 const svgs = {};
-for (const [lang, data] of Object.entries(GUIDES)) {
+for (const [lang, data] of Object.entries(ORDERED)) {
   const svg = renderGuide(lang, data);
   svgs[lang] = svg;
   fs.writeFileSync(path.join(OUT, 'svg', `guia-${lang}.svg`), svg);
@@ -153,10 +155,10 @@ for (const [lang, data] of Object.entries(GUIDES)) {
 // Combined PDF: one page per language.
 const doc = new PDFDocument({ size: 'A4', margin: 0, autoFirstPage: false });
 doc.pipe(fs.createWriteStream(path.join(OUT, 'pdf', 'how-to-play-5-languages.pdf')));
-for (const lang of Object.keys(GUIDES)) {
+for (const lang of Object.keys(ORDERED)) {
   const png = path.join(OUT, `guia-${lang}.png`);
   doc.addPage({ size: 'A4', margin: 0 });
   doc.image(png, 0, 0, { width: 595.28, height: 841.89 });
 }
 doc.end();
-console.log('guides:', Object.keys(GUIDES).join(', '));
+console.log('guides:', Object.keys(ORDERED).join(', '));

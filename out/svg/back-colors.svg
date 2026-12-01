@@ -3,15 +3,15 @@
     
   <defs>
     <linearGradient id="bg-b" x1="0" y1="0" x2="0.3" y2="1">
-      <stop offset="0" stop-color="#EAF6FF"/>
-      <stop offset="1" stop-color="#CFE9FF"/>
+      <stop offset="0" stop-color="#EDF7FF"/>
+      <stop offset="1" stop-color="#D2EAFF"/>
     </linearGradient>
-    <linearGradient id="band-b" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="band-b" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#3D8EDB"/>
       <stop offset="1" stop-color="#1F5E9E"/>
     </linearGradient>
     <radialGradient id="glow-b" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -20,23 +20,23 @@
       <circle cx="60" cy="60" r="40" fill="#FFFFFF"/><circle cx="240" cy="60" r="40" fill="#FFFFFF"/><circle cx="420" cy="60" r="40" fill="#FFFFFF"/><circle cx="600" cy="60" r="40" fill="#FFFFFF"/><circle cx="780" cy="60" r="40" fill="#FFFFFF"/><circle cx="960" cy="60" r="40" fill="#FFFFFF"/><circle cx="60" cy="240" r="40" fill="#FFFFFF"/><circle cx="240" cy="240" r="40" fill="#FFFFFF"/><circle cx="420" cy="240" r="40" fill="#FFFFFF"/><circle cx="600" cy="240" r="40" fill="#FFFFFF"/><circle cx="780" cy="240" r="40" fill="#FFFFFF"/><circle cx="960" cy="240" r="40" fill="#FFFFFF"/><circle cx="60" cy="420" r="40" fill="#FFFFFF"/><circle cx="240" cy="420" r="40" fill="#FFFFFF"/><circle cx="420" cy="420" r="40" fill="#FFFFFF"/><circle cx="600" cy="420" r="40" fill="#FFFFFF"/><circle cx="780" cy="420" r="40" fill="#FFFFFF"/><circle cx="960" cy="420" r="40" fill="#FFFFFF"/><circle cx="60" cy="600" r="40" fill="#FFFFFF"/><circle cx="240" cy="600" r="40" fill="#FFFFFF"/><circle cx="420" cy="600" r="40" fill="#FFFFFF"/><circle cx="600" cy="600" r="40" fill="#FFFFFF"/><circle cx="780" cy="600" r="40" fill="#FFFFFF"/><circle cx="960" cy="600" r="40" fill="#FFFFFF"/><circle cx="60" cy="780" r="40" fill="#FFFFFF"/><circle cx="240" cy="780" r="40" fill="#FFFFFF"/><circle cx="420" cy="780" r="40" fill="#FFFFFF"/><circle cx="600" cy="780" r="40" fill="#FFFFFF"/><circle cx="780" cy="780" r="40" fill="#FFFFFF"/><circle cx="960" cy="780" r="40" fill="#FFFFFF"/><circle cx="60" cy="960" r="40" fill="#FFFFFF"/><circle cx="240" cy="960" r="40" fill="#FFFFFF"/><circle cx="420" cy="960" r="40" fill="#FFFFFF"/><circle cx="600" cy="960" r="40" fill="#FFFFFF"/><circle cx="780" cy="960" r="40" fill="#FFFFFF"/><circle cx="960" cy="960" r="40" fill="#FFFFFF"/>
     </g>
     <rect x="96" y="96" width="808" height="808" rx="160" fill="#FFFFFF" opacity="0.16"/>
-    <circle cx="500" cy="500" r="300" fill="#FFFFFF" opacity="0.94"/>
-    <g transform="translate(500 478) scale(0.95) translate(-200 -200)">
+    <circle cx="500" cy="500" r="296" fill="#FFFFFF" opacity="0.95"/>
+    <g transform="translate(500 486) scale(0.92) translate(-200 -200)">
   <defs>
-    <clipPath id="blobClip"><path d="M200 66 C 292 62 338 128 334 212 C 330 304 276 348 200 348 C 122 348 70 306 66 214 C 62 130 110 70 200 66 Z"/></clipPath>
+    <clipPath id="blobClip"><path d="M200 44 C 300 40 350 116 346 210 C 342 312 284 360 200 360 C 114 360 58 314 54 212 C 50 118 102 48 200 44 Z"/></clipPath>
     <pattern id="pat" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M2 30 Q 10 20 18 30 T 34 30" stroke="#FFFFFF" stroke-width="6" fill="none" opacity="0.45"/></pattern>
   </defs>
-  <path d="M200 66 C 292 62 338 128 334 212 C 330 304 276 348 200 348 C 122 348 70 306 66 214 C 62 130 110 70 200 66 Z" fill="#3D8EDB" />
-  <g clip-path="url(#blobClip)"><rect x="50" y="50" width="300" height="310" fill="url(#pat)"/></g>
-  <path d="M200 66 C 292 62 338 128 334 212 C 330 304 276 348 200 348 C 122 348 70 306 66 214 C 62 130 110 70 200 66 Z" fill="none" stroke="#2E2A3B" stroke-width="6" opacity="0.85"/>
-  <g stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="10" stroke-linecap="round">
-    <circle cx="166" cy="196" r="3" fill="#FFFFFF"/>
-    <circle cx="234" cy="196" r="3" fill="#FFFFFF"/>
-  </g>
+  <path d="M200 44 C 300 40 350 116 346 210 C 342 312 284 360 200 360 C 114 360 58 314 54 212 C 50 118 102 48 200 44 Z" fill="#3D8EDB" />
+  <g clip-path="url(#blobClip)"><rect x="40" y="40" width="320" height="330" fill="url(#pat)"/></g>
+  <path d="M200 44 C 300 40 350 116 346 210 C 342 312 284 360 200 360 C 114 360 58 314 54 212 C 50 118 102 48 200 44 Z" fill="none" stroke="#2E2A3B" stroke-width="6" opacity="0.85"/>
+  <circle cx="168" cy="200" r="13" fill="#FFFFFF"/>
+  <circle cx="232" cy="200" r="13" fill="#FFFFFF"/>
+  <circle cx="172" cy="195" r="4.5" fill="#FFFFFF" opacity="1"/>
+  <circle cx="236" cy="195" r="4.5" fill="#FFFFFF" opacity="1"/>
   
-    <circle cx="116" cy="240" r="15" fill="#FFFFFF" opacity="0.55"/>
-    <circle cx="284" cy="240" r="15" fill="#FFFFFF" opacity="0.55"/>
-  <path d="M174 258 Q 200 292 226 258" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-opacity="0.92"/>
-  <path d="M116 128 Q 150 96 194 104" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" opacity="0.55"/></g>
-    <text x="500" y="912" font-family="Inter-Black" font-size="30" fill="#FFFFFF" fill-opacity="0.9" text-anchor="middle" letter-spacing="7">LITTLE WORLD CARDS</text>
+    <circle cx="118" cy="244" r="14" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="282" cy="244" r="14" fill="#FFFFFF" opacity="0.5"/>
+  <path d="M172 258 Q 200 296 228 258" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M116 118 Q 152 82 200 92" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" opacity="0.5"/></g>
+    <text x="500.00" y="878.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="26" fill="#FFFFFF" text-anchor="middle" letter-spacing="6" fill-opacity="0.9">LITTLE WORLD CARDS</text>
   </svg>

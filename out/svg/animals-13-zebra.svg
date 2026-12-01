@@ -3,65 +3,73 @@
     
   <defs>
     <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
-      <stop offset="0" stop-color="#FFF3D6"/>
-      <stop offset="1" stop-color="#FFE1B0"/>
+      <stop offset="0" stop-color="#FFF6E0"/>
+      <stop offset="1" stop-color="#FFE3B8"/>
     </linearGradient>
-    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#F79B3A"/>
-      <stop offset="1" stop-color="#C46A14"/>
+      <stop offset="1" stop-color="#B96A11"/>
     </linearGradient>
     <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
   </defs>
     <rect width="1000" height="1000" fill="url(#bg-f)"/>
-    <circle cx="90" cy="300" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="140" cy="520" r="5" fill="#C46A14" opacity="0.35"/><circle cx="78" cy="640" r="6" fill="#F79B3A" opacity="0.35"/><circle cx="905" cy="330" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="950" cy="470" r="7" fill="#C46A14" opacity="0.35"/><circle cx="880" cy="600" r="5" fill="#F79B3A" opacity="0.35"/><circle cx="120" cy="400" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="915" cy="380" r="4" fill="#C46A14" opacity="0.35"/>
-    <!-- title chip -->
-    <rect x="300" y="44" width="400" height="86" rx="43" fill="#FFFFFF" opacity="0.95"/>
-    <text x="500.00" y="102.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="50" fill="#C46A14" text-anchor="middle">Animals</text>
+    <circle cx="86" cy="322" r="7" fill="#B96A11" opacity="0.35"/><circle cx="130" cy="520" r="5" fill="#F79B3A" opacity="0.35"/><circle cx="74" cy="640" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="912" cy="336" r="6" fill="#B96A11" opacity="0.35"/><circle cx="956" cy="520" r="7" fill="#F79B3A" opacity="0.35"/><circle cx="886" cy="636" r="5" fill="#FFFFFF" opacity="0.35"/><circle cx="140" cy="420" r="4" fill="#B96A11" opacity="0.35"/><circle cx="920" cy="420" r="4" fill="#F79B3A" opacity="0.35"/>
     
+    <text x="500.00" y="122.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#B96A11" text-anchor="middle" letter-spacing="6">ANIMAIS</text>
+    <path d="M420 140 L 580 140" stroke="#F79B3A" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
     
-    <circle cx="500" cy="450" r="270" fill="url(#glow-f)"/>
-    <rect x="150" y="206" width="700" height="540" rx="116" fill="#FFFFFF" opacity="0.55"/>
-    <rect x="162" y="218" width="676" height="516" rx="106" fill="#FFFFFF" opacity="0.92"/>
-    <g transform="translate(500 470) scale(0.80) translate(-200 -200)">
-  <ellipse cx="200" cy="368" rx="114" ry="16" fill="#000" opacity="0.08"/>
-  <path d="M150 112 L 130 50 L 180 90 Z" fill="#FFFFFF" stroke="#4A4458" stroke-width="5"/>
-  <path d="M250 112 L 270 50 L 220 90 Z" fill="#FFFFFF" stroke="#4A4458" stroke-width="5"/>
-  <defs><clipPath id="zbface"><ellipse cx="200" cy="238" rx="120" ry="118"/></clipPath></defs>
-  <ellipse cx="200" cy="238" rx="120" ry="118" fill="#FFFFFF"/>
-  <g clip-path="url(#zbface)">
-    <path d="M 106.5 132 Q 200 156 293.5 132" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round"/><path d="M 99.5 160 Q 200 184 300.5 160" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round"/><path d="M 92.5 188 Q 200 212 307.5 188" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round"/><path d="M 85.5 216 Q 200 240 314.5 216" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round"/><path d="M 85.5 244 Q 200 268 314.5 244" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round"/><path d="M 92.5 272 Q 200 296 307.5 272" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round"/><path d="M 99.5 300 Q 200 324 300.5 300" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round"/><path d="M 106.5 328 Q 200 352 293.5 328" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round"/>
-  </g>
-  <ellipse cx="200" cy="238" rx="120" ry="118" fill="none" stroke="#4A4458" stroke-width="5"/>
-  <path d="M160 92 Q 176 54 200 52 Q 224 54 240 92 Q 220 116 200 116 Q 180 116 160 92 Z" fill="#FFFFFF" stroke="#4A4458" stroke-width="5"/>
-  <path d="M186 58 Q 194 46 200 60 M 214 58 Q 206 46 200 60" fill="none" stroke="#4A4458" stroke-width="7" stroke-linecap="round"/>
-  <ellipse cx="200" cy="300" rx="76" ry="66" fill="#FFFFFF" stroke="#4A4458" stroke-width="5"/>
+    <circle cx="500" cy="377" r="219" fill="url(#glow-f)"/>
+    <rect x="152" y="144" width="696" height="466" rx="108" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="164" y="156" width="672" height="442" rx="98" fill="#FFFFFF" opacity="0.94"/>
+    <g transform="translate(500 376) scale(0.95) translate(-200 -200)">
+  <ellipse cx="200" cy="392" rx="116" ry="13" fill="#000" opacity="0.07"/>
+  <ellipse cx="200" cy="344" rx="98" ry="54" fill="#FFFFFF"/>
+  <defs>
+    <clipPath id="zbBody"><ellipse cx="200" cy="344" rx="98" ry="54"/></clipPath>
+    <clipPath id="zbNeck"><path d="M176 248 L 168 300 Q 200 318 232 300 L 224 248 Z"/></clipPath>
+    <clipPath id="zbHead"><circle cx="200" cy="190" r="86"/></clipPath>
+  </defs>
+  <g clip-path="url(#zbBody)"><path d="M96 300 Q 200 318 304 300" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 324 Q 200 342 304 324" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 348 Q 200 366 304 348" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 372 Q 200 390 304 372" fill="none" stroke="#4A4458" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <ellipse cx="200" cy="344" rx="98" ry="54" fill="none" stroke="#4A4458" stroke-width="4"/>
+  <ellipse cx="150" cy="392" rx="28" ry="13" fill="#4A4458"/><ellipse cx="250" cy="392" rx="28" ry="13" fill="#4A4458"/>
+  <path d="M176 248 L 168 300 Q 200 318 232 300 L 224 248 Z" fill="#FFFFFF"/>
+  <g clip-path="url(#zbNeck)"><path d="M170 252 Q 200 262 230 252" fill="none" stroke="#4A4458" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M170 274 Q 200 284 230 274" fill="none" stroke="#4A4458" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M170 296 Q 200 306 230 296" fill="none" stroke="#4A4458" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path d="M162 130 L 150 94 Q 150 84 162 86 Q 174 90 180 110 Z" fill="#FFFFFF" stroke="#4A4458" stroke-width="4"/>
+  <path d="M238 130 L 250 94 Q 250 84 238 86 Q 226 90 220 110 Z" fill="#FFFFFF" stroke="#4A4458" stroke-width="4"/>
+  <circle cx="200" cy="190" r="86" fill="#FFFFFF"/>
+  <g clip-path="url(#zbHead)"><path d="M140 150 Q 200 170 260 150" fill="none" stroke="#4A4458" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M140 176 Q 200 196 260 176" fill="none" stroke="#4A4458" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M140 202 Q 200 222 260 202" fill="none" stroke="#4A4458" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M140 228 Q 200 248 260 228" fill="none" stroke="#4A4458" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path d="M176 156 Q 158 216 166 300 L 188 292 Q 176 220 186 160 Z" fill="#4A4458"/>
+  <path d="M224 156 Q 242 216 234 300 L 212 292 Q 224 220 214 160 Z" fill="#4A4458"/>
+  <circle cx="200" cy="190" r="86" fill="none" stroke="#4A4458" stroke-width="4"/>
+  <path d="M200 108 Q 178 122 180 152 Q 190 130 200 128 Q 210 130 220 152 Q 222 122 200 108 Z" fill="#4A4458"/>
+  <ellipse cx="200" cy="242" rx="40" ry="32" fill="#EDEAF2"/>
+  <ellipse cx="186" cy="238" rx="6" ry="8" fill="#4A4458"/>
+  <ellipse cx="214" cy="238" rx="6" ry="8" fill="#4A4458"/>
   
-    <circle cx="166" cy="222" r="14" fill="#2E2A3B"/>
-    <circle cx="234" cy="222" r="14" fill="#2E2A3B"/>
-    <circle cx="170.48" cy="217.24" r="5.04" fill="#FFFFFF"/>
-    <circle cx="238.48" cy="217.24" r="5.04" fill="#FFFFFF"/>
-  <ellipse cx="178" cy="304" rx="9" ry="12" fill="#2E2A3B"/>
-  <ellipse cx="222" cy="304" rx="9" ry="12" fill="#2E2A3B"/>
-  <path d="M178 334 Q 200 350 222 334" fill="none" stroke="#2E2A3B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M200 290 L 200 302" fill="none" stroke="#B9B3C6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <g transform="translate(0 800)">
-      <rect x="114" y="-25" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="-2.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">EN</text>
-      <text x="226.00" y="0.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Zebra</text>
-      <rect x="114" y="14" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="37.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">PT</text>
-      <text x="226.00" y="39.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Zebra</text>
-      <rect x="114" y="53" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="76.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">ES</text>
-      <text x="226.00" y="78.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Cebra</text>
-      <rect x="114" y="92" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="115.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">FR</text>
-      <text x="226.00" y="117.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Zèbre</text>
-      <rect x="114" y="131" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="154.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">DE</text>
-      <text x="226.00" y="156.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Zebra</text></g>
-    <text x="500.00" y="992.00" font-family="Inter-Bold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#8A8195" text-anchor="middle">Bark · Relincho · Relincho · Hennissement · Wiehern</text>
+    <circle cx="169" cy="190" r="13" fill="#FFFFFF"/>
+    <circle cx="231" cy="190" r="13" fill="#FFFFFF"/>
+    <circle cx="169" cy="191" r="7.280000000000001" fill="#2E2A3B"/>
+    <circle cx="231" cy="191" r="7.280000000000001" fill="#2E2A3B"/>
+    <circle cx="172" cy="186" r="2.6" fill="#FFFFFF"/>
+    <circle cx="234" cy="186" r="2.6" fill="#FFFFFF"/>
+  <path d="M184 262 Q 200 274 216 262" fill="none" stroke="#4A4458" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    
+    <text x="500.00" y="620.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="19" fill="#B96A11" text-anchor="middle" letter-spacing="5" fill-opacity="0.75">PORTUGUÊS</text>
+    <text x="500.00" y="694.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="76" fill="#2E2A3B" text-anchor="middle">Zebra</text>
+    
+      <rect x="130" y="729" width="46" height="29" rx="14" fill="#F79B3A" />
+      <text x="153.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="192.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Zebra</text>
+      <rect x="472" y="729" width="46" height="29" rx="14" fill="#F79B3A" />
+      <text x="495.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="534.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Cebra</text>
+      <rect x="130" y="793" width="46" height="29" rx="14" fill="#F79B3A" />
+      <text x="153.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="192.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Zèbre</text>
+      <rect x="472" y="793" width="46" height="29" rx="14" fill="#F79B3A" />
+      <text x="495.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="534.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Zebra</text>
   </svg>

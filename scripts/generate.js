@@ -1,15 +1,16 @@
 // Generates the full deck: individual print-ready card PNGs, an A4 sheet per
-// deck, and a print PDF with cut marks. Run: node scripts/generate.js
+// deck, and a print PDF with cut marks.
+// Portuguese is the primary card language; EN/ES/FR/DE are the learning set.
 const fs = require('fs');
 const path = require('path');
 const PDFDocument = require('pdfkit');
 const { Resvg } = require('@resvg/resvg-js');
 
 const { ILLUSTRATIONS } = require('../data/illustrations');
-const { LANGUAGES, COLORS, ANIMALS, NUMBER_WORDS, STRINGS } = require('../data/content');
+const { LANGUAGES, COLORS, ANIMALS, NUMBER_WORDS } = require('../data/content');
 const {
   frontCard, backCard, numberCard, renderSvgToPng,
-  DECKS, CARD_MM, BLEED_MM, SCALE, CANVAS_MM, textEl, escapeXml, FONT_FILES, SYMBOL_FAMILY,
+  DECKS, CARD_MM, BLEED_MM, CANVAS_MM, SCALE, escapeXml, FONT_FILES, SYMBOL_FAMILY,
 } = require('../lib/render');
 
 const ROOT = path.join(__dirname, '..');
@@ -17,18 +18,15 @@ const OUT = path.join(ROOT, 'out');
 const PNG = path.join(OUT, 'png');
 const SVG = path.join(OUT, 'svg');
 const PDF = path.join(OUT, 'pdf');
-
 for (const d of [PNG, SVG, PDF]) fs.mkdirSync(d, { recursive: true });
 
-const LANGS = LANGUAGES.map((l) => ({ code: l.code, name: null }));
-const NAME_KEY = { en: 'en', pt: 'pt', es: 'es', fr: 'fr', de: 'de' };
+const PRIMARY = 'pt';
+const SECONDARY = LANGUAGES.filter((l) => l.code !== PRIMARY).map((l) => l.code);
 
-function langRows(item, deck) {
-  const accent = DECKS[deck].accent;
-  return LANGUAGES.map((l) => ({ code: l.code, name: item[NAME_KEY[l.code]], color: accent }));
-}
+const secondaryRows = (item) => SECONDARY.map((code) => ({
+  code, name: item[code], color: DECKS[item.__deck]?.accent,
+}));
 
-// --- build the card list ----------------------------------------------------
 const cards = [];
 
 for (const [i, a] of ANIMALS.entries()) {
@@ -38,11 +36,11 @@ for (const [i, a] of ANIMALS.entries()) {
     svg: frontCard({
       deck: 'animals',
       art: ILLUSTRATIONS.animals[a.id](),
-      title: STRINGS.en.animals,
-      langRows: langRows(a, 'animals'),
-      footer: `${a.sound.en} · ${a.sound.pt} · ${a.sound.es} · ${a.sound.fr} · ${a.sound.de}`,
+      title: DECKS.animals.label,
+      primary: a.pt,
+      secondary: SECONDARY.map((code) => ({ code, name: a[code] })),
     }),
-    label: a.en,
+    label: a.pt,
   });
 }
 
@@ -53,10 +51,11 @@ for (const [i, c] of COLORS.entries()) {
     svg: frontCard({
       deck: 'colors',
       art: ILLUSTRATIONS.colorBlob(c),
-      title: STRINGS.en.colors,
-      langRows: langRows(c, 'colors'),
+      title: DECKS.colors.label,
+      primary: c.pt,
+      secondary: SECONDARY.map((code) => ({ code, name: c[code] })),
     }),
-    label: c.en,
+    label: c.pt,
   });
 }
 
@@ -67,15 +66,15 @@ for (const n of NUMBER_WORDS) {
     svg: numberCard({
       deck: 'numbers',
       value: n.n,
-      title: STRINGS.en.numbers,
-      words: LANGUAGES.map((l) => ({ code: l.code, name: n[l.code], color: DECKS.numbers.accent })),
+      primary: n.pt,
+      secondary: SECONDARY.map((code) => ({ code, name: n[code] })),
       dots: ILLUSTRATIONS.countDots(n.n),
     }),
-    label: n.en,
+    label: n.pt,
   });
 }
 
-// --- card back (shared across all decks) ------------------------------------
+// --- card backs (one per deck) ----------------------------------------------
 const BACKS = {};
 for (const deck of Object.keys(DECKS)) {
   const symbol = deck === 'animals' ? ILLUSTRATIONS.animals.butterfly()
@@ -84,44 +83,48 @@ for (const deck of Object.keys(DECKS)) {
   BACKS[deck] = backCard({ deck, symbol });
 }
 
-// --- write individual files -------------------------------------------------
+// --- individual files -------------------------------------------------------
 const SIZE_PX = Math.round(SCALE);
-let count = 0;
 for (const card of cards) {
   fs.writeFileSync(path.join(SVG, card.id + '.svg'), card.svg);
   renderSvgToPng(card.svg, path.join(PNG, card.id + '.png'));
-  count++;
 }
 for (const [deck, svg] of Object.entries(BACKS)) {
   fs.writeFileSync(path.join(SVG, `back-${deck}.svg`), svg);
   renderSvgToPng(svg, path.join(PNG, `back-${deck}.png`));
 }
+console.log(`rendered ${cards.length} card fronts + ${Object.keys(BACKS).length} backs at ${SIZE_PX}px (${CARD_MM}mm + ${BLEED_MM}mm bleed)`);
 
-console.log(`rendered ${count} card fronts + ${Object.keys(BACKS).length} backs at ${SIZE_PX}px (${CARD_MM}mm + ${BLEED_MM}mm bleed)`);
-
-// --- A4 sheet preview -------------------------------------------------------
-const A4 = { w: 2480, h: 3508 };           // A4 at 300 dpi
+// --- A4 sheets --------------------------------------------------------------
+const A4 = { w: 2480, h: 3508 };
 const MARGIN = 120;
-const COLS = 3;
+const COLS = 4;
 const TOP = 210;
-const BOTTOM = 140;
-const CAPTION = 30;
-const GAP_X = 40;
-const GAP_Y = 26;
-const ART_PX = Math.min(
-  Math.floor((A4.w - 2 * MARGIN - (COLS - 1) * GAP_X) / COLS),
-  Math.floor((A4.h - TOP - BOTTOM - 3 * CAPTION - 3 * GAP_Y) / 4),
-);
-const STEP_X = ART_PX + GAP_X;
-const STEP_Y = ART_PX + CAPTION + GAP_Y;
-const BORDER = Math.max(2, Math.round((BLEED_MM / CANVAS_MM) * ART_PX));
+const BOTTOM = 150;
+const CAPTION = 28;
+const GAP_X = 34;
+const GAP_Y = 22;
 
-function pngDataUri(file) {
-  return 'data:image/png;base64,' + fs.readFileSync(file).toString('base64');
+// Size the tiles so every card of the deck fits one A4 page.
+function layoutFor(count) {
+  const rows = Math.ceil(count / COLS);
+  const byWidth = (A4.w - 2 * MARGIN - (COLS - 1) * GAP_X) / COLS;
+  const byHeight = (A4.h - TOP - BOTTOM - (rows - 1) * GAP_Y - rows * CAPTION) / rows;
+  const art = Math.floor(Math.min(byWidth, byHeight));
+  return {
+    rows,
+    art,
+    stepX: art + GAP_X,
+    stepY: art + CAPTION + GAP_Y,
+    border: Math.max(2, Math.round((BLEED_MM / CANVAS_MM) * art)),
+  };
 }
+
+const pngDataUri = (file) => 'data:image/png;base64,' + fs.readFileSync(file).toString('base64');
 
 function sheetFor(deck) {
   const items = cards.filter((c) => c.deck === deck);
+  const { art: ART_PX, stepX: STEP_X, stepY: STEP_Y, border: BORDER } = layoutFor(items.length);
   const backPng = pngDataUri(path.join(PNG, `back-${deck}.png`));
   const cells = items.map((card, i) => {
     const col = i % COLS;
@@ -133,7 +136,7 @@ function sheetFor(deck) {
         <image width="${ART_PX}" height="${ART_PX}" href="${pngDataUri(path.join(PNG, card.id + '.png'))}"/>
         <rect x="${BORDER}" y="${BORDER}" width="${ART_PX - 2 * BORDER}" height="${ART_PX - 2 * BORDER}"
           fill="none" stroke="#8C93A3" stroke-width="1.5" stroke-dasharray="10 8"/>
-        <text x="${ART_PX / 2}" y="${ART_PX + 21}" font-family="${SYMBOL_FAMILY}" font-size="17" fill="#9AA0AE" text-anchor="middle">${escapeXml(card.label)}</text>
+        <text x="${ART_PX / 2}" y="${ART_PX + 20}" font-family="${SYMBOL_FAMILY}" font-size="16" fill="#9AA0AE" text-anchor="middle">${escapeXml(card.label)}</text>
       </g>`;
   }).join('');
 
@@ -146,22 +149,21 @@ function sheetFor(deck) {
     <rect width="${A4.w}" height="${A4.h}" fill="#FFFFFF"/>
     <text x="${MARGIN}" y="104" font-family="${SYMBOL_FAMILY}" font-size="48" fill="#2E2A3B">Little World Cards</text>
     <text x="${MARGIN}" y="154" font-family="Inter-Regular" font-size="28" fill="#6B7280">${escapeXml(
-      `${STRINGS.en[deck]} · 5 languages · ${items.length} cards · card ${CARD_MM} × ${CARD_MM} mm`,
+      `${DECKS[deck].label} · português + 4 línguas · ${items.length} cartões · ${CARD_MM} × ${CARD_MM} mm`,
     )}</text>
-    <text x="${A4.w - MARGIN}" y="104" font-family="${SYMBOL_FAMILY}" font-size="28" fill="#B9B2C9" text-anchor="end">print at 100%</text>
-    <text x="${A4.w - MARGIN}" y="150" font-family="Inter-Regular" font-size="24" fill="#B9B2C9" text-anchor="end">cut on the dashed line</text>
+    <text x="${A4.w - MARGIN}" y="104" font-family="${SYMBOL_FAMILY}" font-size="28" fill="#B9B2C9" text-anchor="end">imprimir a 100%</text>
+    <text x="${A4.w - MARGIN}" y="150" font-family="Inter-Regular" font-size="24" fill="#B9B2C9" text-anchor="end">cortar na linha tracejada</text>
     ${cells}
     <g transform="translate(${bx} ${by})">
       <image width="${ART_PX}" height="${ART_PX}" href="${backPng}"/>
       <rect x="${BORDER}" y="${BORDER}" width="${ART_PX - 2 * BORDER}" height="${ART_PX - 2 * BORDER}"
         fill="none" stroke="#8C93A3" stroke-width="1.5" stroke-dasharray="10 8"/>
-      <text x="${ART_PX / 2}" y="${ART_PX + 21}" font-family="${SYMBOL_FAMILY}" font-size="17" fill="#9AA0AE" text-anchor="middle">card back</text>
+      <text x="${ART_PX / 2}" y="${ART_PX + 20}" font-family="${SYMBOL_FAMILY}" font-size="16" fill="#9AA0AE" text-anchor="middle">verso</text>
     </g>
     <line x1="${MARGIN}" y1="${A4.h - 104}" x2="${A4.w - MARGIN}" y2="${A4.h - 104}" stroke="#E5E1EE" stroke-width="3"/>
-    <text x="${MARGIN}" y="${A4.h - 62}" font-family="Inter-Regular" font-size="23" fill="#9AA0AE">Cut on the dashed line, round the corners, then print the back once per deck.</text>
+    <text x="${MARGIN}" y="${A4.h - 62}" font-family="Inter-Regular" font-size="23" fill="#9AA0AE">Cortar na linha tracejada, arredondar os cantos e imprimir o verso uma vez por baralho.</text>
   </svg>`;
 }
-const MM3 = (mm) => (mm / 25.4) * 300;
 
 for (const deck of Object.keys(DECKS)) {
   const sheet = sheetFor(deck);
@@ -176,20 +178,19 @@ function makePdf(file, deckOrder) {
   doc.pipe(fs.createWriteStream(file));
   const mm = (v) => (v * 72) / 25.4;
   const PAGE_W = mm(210);
-  const PAGE_H = mm(297);
   const M = mm(10);
   const CELL = mm(CARD_MM + BLEED_MM);
   const GAP = mm(4);
+  const perRow = 3;
+  const perPage = 9;
 
   for (const deck of deckOrder) {
     const items = cards.filter((c) => c.deck === deck);
-    const perRow = 3;
-    const perPage = 9;
     for (let p = 0; p * perPage < items.length; p++) {
       doc.addPage({ size: 'A4', margin: 0 });
       doc.fontSize(9).fillColor('#555').text(
-        `Little World Cards — ${deck} — cut on the dashed line — cards ${CARD_MM} x ${CARD_MM} mm`,
-        M, M - mm(5) > 0 ? mm(4) : mm(4), { width: PAGE_W - 2 * M },
+        `Little World Cards — ${DECKS[deck].label} — português + inglês, espanhol, francês, alemão — cortar na linha tracejada`,
+        M, mm(4), { width: PAGE_W - 2 * M },
       );
       items.slice(p * perPage, (p + 1) * perPage).forEach((card, i) => {
         const col = i % perRow;
@@ -203,9 +204,8 @@ function makePdf(file, deckOrder) {
         doc.moveTo(x, y + mm(BLEED_MM)).lineTo(x + mm(BLEED_MM), y + mm(BLEED_MM)).stroke();
       });
     }
-    // Add the card back once per deck.
     doc.addPage({ size: 'A4', margin: 0 });
-    doc.fontSize(9).fillColor('#555').text(`Little World Cards — ${deck} — card back (print on the reverse side)`, M, mm(4), { width: PAGE_W - 2 * M });
+    doc.fontSize(9).fillColor('#555').text(`Little World Cards — ${DECKS[deck].label} — verso (imprimir no reverso)`, M, mm(4), { width: PAGE_W - 2 * M });
     doc.image(path.join(PNG, `back-${deck}.png`), M, mm(12), { width: CELL, height: CELL });
   }
   doc.end();
@@ -214,3 +214,28 @@ function makePdf(file, deckOrder) {
 const pdfPath = path.join(PDF, 'little-world-cards-print.pdf');
 makePdf(pdfPath, Object.keys(DECKS));
 console.log('wrote', pdfPath);
+
+// --- deck previews ----------------------------------------------------------
+for (const deck of Object.keys(DECKS)) {
+  const items = cards.filter((c) => c.deck === deck);
+  const PC = 4;
+  const CELL = 520;
+  const GP = 24;
+  const MG = 40;
+  const rows = Math.ceil(items.length / PC);
+  const PW = MG * 2 + PC * CELL + (PC - 1) * GP;
+  const PH = 170 + MG + rows * (CELL + 70) + (rows - 1) * GP + MG;
+  const body = items.map((card, i) => {
+    const c = i % PC;
+    const r = Math.floor(i / PC);
+    const x = MG + c * (CELL + GP);
+    const y = 170 + MG + r * (CELL + 70 + GP);
+    return `<g transform="translate(${x} ${y})"><image width="${CELL}" height="${CELL}" href="${pngDataUri(path.join(PNG, card.id + '.png'))}"/></g>`;
+  }).join('');
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${PW}" height="${PH}"><rect width="${PW}" height="${PH}" fill="#F7F4FB"/>` +
+    `<text x="${MG}" y="110" font-family="${SYMBOL_FAMILY}" font-size="72" fill="#2E2A3B">Little World Cards — ${escapeXml(DECKS[deck].label)}</text>` +
+    `<text x="${MG}" y="162" font-family="Inter-Regular" font-size="34" fill="#7A7288">${items.length} cartões · ${CARD_MM}×${CARD_MM} mm · português + 4 línguas</text>${body}</svg>`;
+  const r = new Resvg(svg, { font: { fontFiles: FONT_FILES, loadSystemFonts: false }, fitTo: { mode: 'width', value: Math.round(PW * 1.6) } });
+  fs.writeFileSync(path.join(OUT, `preview-${deck}.png`), r.render().asPng());
+}
+console.log('wrote deck previews');

@@ -1,55 +1,69 @@
 # Little World Cards
 
-Printable, laminate-ready learning cards for small children — **animals, colors and numbers**,
-each card labelled in the **five main world languages**: English, Português, Español, Français, Deutsch.
+Cartões de aprendizagem para imprimir e plastificar, para crianças dos 3 aos 7 anos.
+**O português é a língua principal do cartão** (palavra grande, em destaque) e as outras
+quatro — inglês, espanhol, francês e alemão — aparecem em segundo plano, como línguas a aprender.
 
-41 cards total (20 animals + 10 colors + 11 numbers from 0 to 10), drawn as clean vector art
-so everything prints sharp at any size.
+41 cartões: **20 animais**, **10 cores** e **11 números (0 a 10)**.
 
-## What you get
+## Como está organizado cada cartão
 
-| File | What it is |
+```
+        ANIMAIS                  ← nome do baralho, em português
+   ┌─────────────────┐
+   │   ilustração    │
+   └─────────────────┘
+        PORTUGUÊS
+          Cão                    ← palavra principal
+      EN Dog    ES Perro
+      FR Chien  DE Hund          ← as quatro línguas a aprender
+```
+
+Tamanho final: **65 × 65 mm**, com 3 mm de sangria. Todo o conteúdo fica a 5 mm
+da linha de corte, por isso um corte ligeiramente torto não estraga o cartão.
+
+## Ficheiros
+
+| Ficheiro | O que é |
 |---|---|
-| `out/pdf/little-world-cards-print.pdf` | **Main print file.** A4 pages, 9 cards per page, cut marks, plus the matching card back per deck. |
-| `out/pdf/how-to-play-5-languages.pdf` | 5 game ideas and printing/laminating tips, one A4 page per language. |
-| `out/folha-animals-A4.png` | Animals deck laid out on one A4 sheet. |
-| `out/folha-colors-A4.png` | Colors deck on one A4 sheet. |
-| `out/folha-numbers-A4.png` | Numbers deck on one A4 sheet. |
-| `out/png/<card>.png` | Every card as a single 300 dpi image (839 × 839 px). |
-| `out/preview-animals.png` | All 20 animal cards at a glance. |
-| `out/preview-colors.png` | All 10 color cards. |
-| `out/preview-numbers.png` | All 11 number cards. |
-| `out/guia-<lang>.png` | The "how to play" page per language. |
+| `out/pdf/little-world-cards-print.pdf` | **Ficheiro principal de impressão.** A4, 9 cartões por página, marcas de corte e o verso de cada baralho. |
+| `out/pdf/how-to-play-5-languages.pdf` | Jogos e instruções de impressão, uma página por língua (português primeiro). |
+| `out/folha-animals-A4.png` | Baralho dos animais numa folha A4 (20 cartões + verso). |
+| `out/folha-colors-A4.png` | Baralho das cores numa folha A4. |
+| `out/folha-numbers-A4.png` | Baralho dos números numa folha A4. |
+| `out/png/<cartão>.png` | Cada cartão isolado, 300 dpi (839 × 839 px). |
+| `out/preview-<baralho>.png` | Todos os cartões de um baralho de uma só vez. |
+| `out/guia-<língua>.png` | Página "como jogar" por língua. |
 
-## Printing and laminating
+## Imprimir e plastificar
 
-1. Print **at 100% / "actual size"** — never "fit to page", or the cards shrink.
-2. Use 200–250 g/m² card stock if your printer allows it.
-3. Cut on the **dashed line** (the artwork already includes a 3 mm bleed, so a slightly wobbly cut is fine).
-4. Leave a small white border (2 mm), then round the corners with a corner punch before laminating.
-5. Laminate at 80–125 micron. Wipe with a damp cloth — the cards clean up and last for years.
+1. Imprimir a **100% / tamanho real** — nunca "ajustar à página".
+2. Papel de 200–250 g/m², se a impressora permitir.
+3. Cortar na **linha tracejada**.
+4. Deixar 2 mm de margem e arredondar os cantos (furador de cantos) **antes** de plastificar.
+5. Plastificar a 80–125 mícron. Limpa-se com um pano húmido e dura anos.
 
-Card size: **65 × 65 mm** finished. Everything important sits at least 5 mm inside the cut line.
+## Regerar
 
-## Regenerating
-
-Requires Node.js 18+.
+Precisa de Node.js 18+.
 
 ```bash
 npm install
-npm run build      # cards + guides
-npm run cards      # cards only
-npm run preview    # quick sample render to /tmp/kilo2/prev
+npm run build      # cartões + guias
+npm run cards      # só os cartões
+npm run guides     # só os guias
 ```
 
-- Edit words and translations in `data/content.js`
-- Edit drawings in `data/illustrations.js` (each returns SVG inside a 400 × 400 box)
-- Layout, print marks and fonts in `lib/render.js`
-- Game text in `scripts/generate-guides.js`
+- Palavras e traduções: `data/content.js`
+- Desenhos: `data/illustrations.js` (cada um devolve SVG dentro de uma caixa de 400 × 400)
+- Layout, margens e tipografia: `lib/render.js`
+- Texto dos jogos: `scripts/generate-guides.js`
 
-## Fonts
+## Notas técnicas
 
-The card text uses **Inter** (Latin), **Noto Sans JP** (Japanese, kept for name cards),
-**Noto Sans Devanagari** and **Noto Sans Arabic**, so the pipeline already renders the
-other major world scripts if you add them to the content file.
-Font files live in `fonts/` and are open-licensed (SIL Open Font License / Apache 2.0).
+- Vector em vez de bitmap: imprime nítido em qualquer tamanho.
+- Tipografia: **Inter** (latim), com Noto Sans JP / Devanagari / Arabic já carregados,
+  para acrescentar outras escritas basta adicionar as palavras em `data/content.js`.
+- As cores têm um padrão tátil diferente em cada cartão, o que ajuda crianças daltónicas
+  e dá um segundo critério de identificação.
+- Fontes com licença aberta (SIL OFL / Apache 2.0), em `fonts/`.

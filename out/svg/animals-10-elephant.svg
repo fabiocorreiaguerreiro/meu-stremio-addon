@@ -3,62 +3,64 @@
     
   <defs>
     <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
-      <stop offset="0" stop-color="#FFF3D6"/>
-      <stop offset="1" stop-color="#FFE1B0"/>
+      <stop offset="0" stop-color="#FFF6E0"/>
+      <stop offset="1" stop-color="#FFE3B8"/>
     </linearGradient>
-    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#F79B3A"/>
-      <stop offset="1" stop-color="#C46A14"/>
+      <stop offset="1" stop-color="#B96A11"/>
     </linearGradient>
     <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
   </defs>
     <rect width="1000" height="1000" fill="url(#bg-f)"/>
-    <circle cx="90" cy="300" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="140" cy="520" r="5" fill="#C46A14" opacity="0.35"/><circle cx="78" cy="640" r="6" fill="#F79B3A" opacity="0.35"/><circle cx="905" cy="330" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="950" cy="470" r="7" fill="#C46A14" opacity="0.35"/><circle cx="880" cy="600" r="5" fill="#F79B3A" opacity="0.35"/><circle cx="120" cy="400" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="915" cy="380" r="4" fill="#C46A14" opacity="0.35"/>
-    <!-- title chip -->
-    <rect x="300" y="44" width="400" height="86" rx="43" fill="#FFFFFF" opacity="0.95"/>
-    <text x="500.00" y="102.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="50" fill="#C46A14" text-anchor="middle">Animals</text>
+    <circle cx="86" cy="322" r="7" fill="#B96A11" opacity="0.35"/><circle cx="130" cy="520" r="5" fill="#F79B3A" opacity="0.35"/><circle cx="74" cy="640" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="912" cy="336" r="6" fill="#B96A11" opacity="0.35"/><circle cx="956" cy="520" r="7" fill="#F79B3A" opacity="0.35"/><circle cx="886" cy="636" r="5" fill="#FFFFFF" opacity="0.35"/><circle cx="140" cy="420" r="4" fill="#B96A11" opacity="0.35"/><circle cx="920" cy="420" r="4" fill="#F79B3A" opacity="0.35"/>
     
+    <text x="500.00" y="122.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#B96A11" text-anchor="middle" letter-spacing="6">ANIMAIS</text>
+    <path d="M420 140 L 580 140" stroke="#F79B3A" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
     
-    <circle cx="500" cy="450" r="270" fill="url(#glow-f)"/>
-    <rect x="150" y="206" width="700" height="540" rx="116" fill="#FFFFFF" opacity="0.55"/>
-    <rect x="162" y="218" width="676" height="516" rx="106" fill="#FFFFFF" opacity="0.92"/>
-    <g transform="translate(500 470) scale(0.80) translate(-200 -200)">
-  <ellipse cx="200" cy="372" rx="130" ry="16" fill="#000" opacity="0.08"/>
-  <ellipse cx="106" cy="228" rx="62" ry="86" fill="#A9BCCF" transform="rotate(-14 106 228)"/>
-  <ellipse cx="294" cy="228" rx="62" ry="86" fill="#A9BCCF" transform="rotate(14 294 228)"/>
-  <ellipse cx="106" cy="230" rx="38" ry="60" fill="#C3D2E1" transform="rotate(-14 106 230)"/>
-  <ellipse cx="294" cy="230" rx="38" ry="60" fill="#C3D2E1" transform="rotate(14 294 230)"/>
-  <ellipse cx="200" cy="222" rx="116" ry="112" fill="#A9BCCF"/>
-  <path d="M200 320 Q 196 360 216 374 Q 236 380 240 366 Q 232 360 226 344" fill="#A9BCCF" stroke="#8FA6BC" stroke-width="4"/>
+    <circle cx="500" cy="377" r="219" fill="url(#glow-f)"/>
+    <rect x="152" y="144" width="696" height="466" rx="108" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="164" y="156" width="672" height="442" rx="98" fill="#FFFFFF" opacity="0.94"/>
+    <g transform="translate(500 376) scale(0.95) translate(-200 -200)">
+  <ellipse cx="200" cy="392" rx="116" ry="13" fill="#000" opacity="0.07"/>
+  <ellipse cx="200" cy="352" rx="110" ry="70" fill="#A9BCCF"/>
+  <ellipse cx="200" cy="344" rx="54" ry="44" fill="#C3D2E1"/>
+  <ellipse cx="148" cy="394" rx="32" ry="16" fill="#A9BCCF"/><ellipse cx="252" cy="394" rx="32" ry="16" fill="#A9BCCF"/>
+  <ellipse cx="98" cy="196" rx="52" ry="68" fill="#A9BCCF" transform="rotate(-12 98 196)"/>
+  <ellipse cx="302" cy="196" rx="52" ry="68" fill="#A9BCCF" transform="rotate(12 302 196)"/>
+  <ellipse cx="104" cy="198" rx="30" ry="44" fill="#C3D2E1" transform="rotate(-12 104 198)"/>
+  <ellipse cx="296" cy="198" rx="30" ry="44" fill="#C3D2E1" transform="rotate(12 296 198)"/>
+  <circle cx="200" cy="192" r="94" fill="#A9BCCF"/>
+  <ellipse cx="200" cy="212" rx="62" ry="52" fill="#BCCCDD"/>
+  <path d="M200 222 Q 178 248 178 292 Q 178 344 200 356 Q 222 344 222 292 Q 222 248 200 222 Z" fill="#A9BCCF" stroke="#8FA6BC" stroke-width="4"/>
+  <path d="M184 300 Q 200 312 216 300" fill="none" stroke="#8FA6BC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 250 Q 152 268 138 262" fill="none" stroke="#E9DCC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 250 Q 248 268 262 262" fill="none" stroke="#E9DCC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   
-    <circle cx="171" cy="204" r="13" fill="#2E2A3B"/>
-    <circle cx="229" cy="204" r="13" fill="#2E2A3B"/>
-    <circle cx="175.16" cy="199.58" r="4.68" fill="#FFFFFF"/>
-    <circle cx="233.16" cy="199.58" r="4.68" fill="#FFFFFF"/>
+    <circle cx="170" cy="176" r="12" fill="#2E2A3B"/>
+    <circle cx="230" cy="176" r="12" fill="#2E2A3B"/>
+    <circle cx="173.6" cy="171.92" r="4.08" fill="#FFFFFF"/>
+    <circle cx="233.6" cy="171.92" r="4.08" fill="#FFFFFF"/>
   
-    <circle cx="126" cy="256" r="15" fill="#E38FA3" opacity="0.55"/>
-    <circle cx="274" cy="256" r="15" fill="#E38FA3" opacity="0.55"/>
-  <path d="M160 262 Q 176 278 196 276" fill="none" stroke="#8FA6BC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M240 262 Q 224 278 204 276" fill="none" stroke="#8FA6BC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M180 314 Q 200 330 220 314" fill="none" stroke="#E86A8A" stroke-width="9" stroke-linecap="round"/></g>
-    <g transform="translate(0 800)">
-      <rect x="114" y="-25" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="-2.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">EN</text>
-      <text x="226.00" y="0.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Elephant</text>
-      <rect x="114" y="14" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="37.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">PT</text>
-      <text x="226.00" y="39.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Elefante</text>
-      <rect x="114" y="53" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="76.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">ES</text>
-      <text x="226.00" y="78.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Elefante</text>
-      <rect x="114" y="92" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="115.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">FR</text>
-      <text x="226.00" y="117.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Éléphant</text>
-      <rect x="114" y="131" width="56" height="31" rx="15" fill="#F79B3A" />
-      <text x="142.00" y="154.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">DE</text>
-      <text x="226.00" y="156.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Elefant</text></g>
-    <text x="500.00" y="992.00" font-family="Inter-Bold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#8A8195" text-anchor="middle">Trumpet · Prruu · Prrrr · Brrrr · Töröö</text>
+    <circle cx="108" cy="214" r="14" fill="#E38FA3" opacity="0.5"/>
+    <circle cx="292" cy="214" r="14" fill="#E38FA3" opacity="0.5"/></g>
+    
+    <text x="500.00" y="620.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="19" fill="#B96A11" text-anchor="middle" letter-spacing="5" fill-opacity="0.75">PORTUGUÊS</text>
+    <text x="500.00" y="694.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="76" fill="#2E2A3B" text-anchor="middle">Elefante</text>
+    
+      <rect x="130" y="729" width="46" height="29" rx="14" fill="#F79B3A" />
+      <text x="153.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="192.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Elephant</text>
+      <rect x="472" y="729" width="46" height="29" rx="14" fill="#F79B3A" />
+      <text x="495.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="534.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Elefante</text>
+      <rect x="130" y="793" width="46" height="29" rx="14" fill="#F79B3A" />
+      <text x="153.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="192.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Éléphant</text>
+      <rect x="472" y="793" width="46" height="29" rx="14" fill="#F79B3A" />
+      <text x="495.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="534.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Elefant</text>
   </svg>

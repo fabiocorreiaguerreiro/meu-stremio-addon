@@ -3,60 +3,58 @@
     
   <defs>
     <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
-      <stop offset="0" stop-color="#EAF6FF"/>
-      <stop offset="1" stop-color="#CFE9FF"/>
+      <stop offset="0" stop-color="#EDF7FF"/>
+      <stop offset="1" stop-color="#D2EAFF"/>
     </linearGradient>
-    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#3D8EDB"/>
       <stop offset="1" stop-color="#1F5E9E"/>
     </linearGradient>
     <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
   </defs>
     <rect width="1000" height="1000" fill="url(#bg-f)"/>
-    <circle cx="90" cy="300" r="7" fill="#3D8EDB" opacity="0.35"/><circle cx="140" cy="520" r="5" fill="#FFFFFF" opacity="0.35"/><circle cx="78" cy="640" r="6" fill="#1F5E9E" opacity="0.35"/><circle cx="905" cy="330" r="6" fill="#3D8EDB" opacity="0.35"/><circle cx="950" cy="470" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="880" cy="600" r="5" fill="#1F5E9E" opacity="0.35"/><circle cx="120" cy="400" r="4" fill="#3D8EDB" opacity="0.35"/><circle cx="915" cy="380" r="4" fill="#FFFFFF" opacity="0.35"/>
-    <!-- title chip -->
-    <rect x="300" y="44" width="400" height="86" rx="43" fill="#FFFFFF" opacity="0.95"/>
-    <text x="500.00" y="102.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="50" fill="#1F5E9E" text-anchor="middle">Colors</text>
+    <circle cx="86" cy="322" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="130" cy="520" r="5" fill="#1F5E9E" opacity="0.35"/><circle cx="74" cy="640" r="6" fill="#3D8EDB" opacity="0.35"/><circle cx="912" cy="336" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="956" cy="520" r="7" fill="#1F5E9E" opacity="0.35"/><circle cx="886" cy="636" r="5" fill="#3D8EDB" opacity="0.35"/><circle cx="140" cy="420" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="920" cy="420" r="4" fill="#1F5E9E" opacity="0.35"/>
     
+    <text x="500.00" y="122.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#1F5E9E" text-anchor="middle" letter-spacing="6">CORES</text>
+    <path d="M420 140 L 580 140" stroke="#3D8EDB" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
     
-    <circle cx="500" cy="450" r="270" fill="url(#glow-f)"/>
-    <rect x="150" y="206" width="700" height="540" rx="116" fill="#FFFFFF" opacity="0.55"/>
-    <rect x="162" y="218" width="676" height="516" rx="106" fill="#FFFFFF" opacity="0.92"/>
-    <g transform="translate(500 470) scale(0.80) translate(-200 -200)">
+    <circle cx="500" cy="377" r="219" fill="url(#glow-f)"/>
+    <rect x="152" y="144" width="696" height="466" rx="108" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="164" y="156" width="672" height="442" rx="98" fill="#FFFFFF" opacity="0.94"/>
+    <g transform="translate(500 376) scale(0.95) translate(-200 -200)">
   <defs>
-    <clipPath id="blobClip"><path d="M200 66 C 292 62 338 128 334 212 C 330 304 276 348 200 348 C 122 348 70 306 66 214 C 62 130 110 70 200 66 Z"/></clipPath>
+    <clipPath id="blobClip"><path d="M200 44 C 300 40 350 116 346 210 C 342 312 284 360 200 360 C 114 360 58 314 54 212 C 50 118 102 48 200 44 Z"/></clipPath>
     <pattern id="pat" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M17 26 C 6 18 6 8 12 6 C 15 5 17 9 17 9 C 17 9 19 5 22 6 C 28 8 28 18 17 26 Z" fill="#FFFFFF" opacity="0.5"/></pattern>
   </defs>
-  <path d="M200 66 C 292 62 338 128 334 212 C 330 304 276 348 200 348 C 122 348 70 306 66 214 C 62 130 110 70 200 66 Z" fill="#F2739F" />
-  <g clip-path="url(#blobClip)"><rect x="50" y="50" width="300" height="310" fill="url(#pat)"/></g>
-  <path d="M200 66 C 292 62 338 128 334 212 C 330 304 276 348 200 348 C 122 348 70 306 66 214 C 62 130 110 70 200 66 Z" fill="none" stroke="#2E2A3B" stroke-width="6" opacity="0.85"/>
-  <g stroke="#2E2A3B" stroke-width="10" stroke-linecap="round">
-    <circle cx="166" cy="196" r="3" fill="#2E2A3B"/>
-    <circle cx="234" cy="196" r="3" fill="#2E2A3B"/>
-  </g>
+  <path d="M200 44 C 300 40 350 116 346 210 C 342 312 284 360 200 360 C 114 360 58 314 54 212 C 50 118 102 48 200 44 Z" fill="#F2739F" />
+  <g clip-path="url(#blobClip)"><rect x="40" y="40" width="320" height="330" fill="url(#pat)"/></g>
+  <path d="M200 44 C 300 40 350 116 346 210 C 342 312 284 360 200 360 C 114 360 58 314 54 212 C 50 118 102 48 200 44 Z" fill="none" stroke="#2E2A3B" stroke-width="6" opacity="0.85"/>
+  <circle cx="168" cy="200" r="13" fill="#2E2A3B"/>
+  <circle cx="232" cy="200" r="13" fill="#2E2A3B"/>
+  <circle cx="172" cy="195" r="4.5" fill="#FFFFFF" opacity="0"/>
+  <circle cx="236" cy="195" r="4.5" fill="#FFFFFF" opacity="0"/>
   
-    <circle cx="116" cy="240" r="15" fill="#F58CA8" opacity="0.55"/>
-    <circle cx="284" cy="240" r="15" fill="#F58CA8" opacity="0.55"/>
-  <path d="M174 258 Q 200 292 226 258" fill="none" stroke="#2E2A3B" stroke-width="9" stroke-linecap="round" />
-  <path d="M116 128 Q 150 96 194 104" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" opacity="0.55"/></g>
-    <g transform="translate(0 800)">
-      <rect x="114" y="-25" width="56" height="31" rx="15" fill="#3D8EDB" />
-      <text x="142.00" y="-2.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">EN</text>
-      <text x="226.00" y="0.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Pink</text>
-      <rect x="114" y="14" width="56" height="31" rx="15" fill="#3D8EDB" />
-      <text x="142.00" y="37.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">PT</text>
-      <text x="226.00" y="39.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Rosa</text>
-      <rect x="114" y="53" width="56" height="31" rx="15" fill="#3D8EDB" />
-      <text x="142.00" y="76.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">ES</text>
-      <text x="226.00" y="78.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Rosa</text>
-      <rect x="114" y="92" width="56" height="31" rx="15" fill="#3D8EDB" />
-      <text x="142.00" y="115.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">FR</text>
-      <text x="226.00" y="117.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Rose</text>
-      <rect x="114" y="131" width="56" height="31" rx="15" fill="#3D8EDB" />
-      <text x="142.00" y="154.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">DE</text>
-      <text x="226.00" y="156.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Rosa</text></g>
+    <circle cx="118" cy="244" r="14" fill="#F58CA8" opacity="0.5"/>
+    <circle cx="282" cy="244" r="14" fill="#F58CA8" opacity="0.5"/>
+  <path d="M172 258 Q 200 296 228 258" fill="none" stroke="#2E2A3B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M116 118 Q 152 82 200 92" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" opacity="0.5"/></g>
     
+    <text x="500.00" y="620.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="19" fill="#1F5E9E" text-anchor="middle" letter-spacing="5" fill-opacity="0.75">PORTUGUÊS</text>
+    <text x="500.00" y="694.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="76" fill="#2E2A3B" text-anchor="middle">Rosa</text>
+    
+      <rect x="130" y="729" width="46" height="29" rx="14" fill="#3D8EDB" />
+      <text x="153.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="192.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Pink</text>
+      <rect x="472" y="729" width="46" height="29" rx="14" fill="#3D8EDB" />
+      <text x="495.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="534.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Rosa</text>
+      <rect x="130" y="793" width="46" height="29" rx="14" fill="#3D8EDB" />
+      <text x="153.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="192.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Rose</text>
+      <rect x="472" y="793" width="46" height="29" rx="14" fill="#3D8EDB" />
+      <text x="495.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="534.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Rosa</text>
   </svg>
