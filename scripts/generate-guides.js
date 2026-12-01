@@ -138,7 +138,7 @@ function renderGuide(lang, data) {
     <text x="${M}" y="326" font-family="Inter-Regular" font-size="32" fill="#8A8195">${escapeXml(data.subtitle)}</text>
     ${line(M, W - M, 366, '#EADFF4')}
     ${parts.join('')}
-    <text x="${M}" y="${H - 70}" font-family="Inter-Regular" font-size="26" fill="#B9B2C9">Animais · Cores · Números · Formas · Frutas · Veículos — 5 línguas: Português · English · Español · Français · Deutsch</text>
+    <text x="${M}" y="${H - 70}" font-family="Inter-Regular" font-size="26" fill="#B9B2C9">Animais · Cores · Números · Formas · Frutas · Veículos · Roupas · Comida · Animais do mar — 5 línguas: Português · English · Español · Français · Deutsch</text>
   </svg>`;
 }
 

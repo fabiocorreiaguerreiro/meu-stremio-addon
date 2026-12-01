@@ -83,7 +83,11 @@ function backSymbol(deck) {
     case 'shape': return ILLUSTRATIONS.shapes({ id: b.id, fill: b.fill });
     case 'fruit': return ILLUSTRATIONS.fruits[b.id]();
     case 'vehicle': return ILLUSTRATIONS.vehicles[b.id]();
-    default: return ILLUSTRATIONS.starBadge(deck.palette.accent);
+    default: {
+      const group = ILLUSTRATIONS[b.type];
+      if (group && typeof group[b.id] === 'function') return group[b.id]();
+      return ILLUSTRATIONS.starBadge(deck.palette.accent);
+    }
   }
 }
 

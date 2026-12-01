@@ -1,0 +1,54 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFF1EC"/>
+      <stop offset="1" stop-color="#FFDCCF"/>
+    </linearGradient>
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2703D"/>
+      <stop offset="1" stop-color="#A8431A"/>
+    </linearGradient>
+    <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#bg-f)"/>
+    <circle cx="86" cy="322" r="7" fill="#F2703D" opacity="0.35"/><circle cx="130" cy="520" r="5" fill="#FFFFFF" opacity="0.35"/><circle cx="74" cy="640" r="6" fill="#A8431A" opacity="0.35"/><circle cx="912" cy="336" r="6" fill="#F2703D" opacity="0.35"/><circle cx="956" cy="520" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="886" cy="636" r="5" fill="#A8431A" opacity="0.35"/><circle cx="140" cy="420" r="4" fill="#F2703D" opacity="0.35"/><circle cx="920" cy="420" r="4" fill="#FFFFFF" opacity="0.35"/>
+    
+    <text x="500.00" y="122.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#A8431A" text-anchor="middle" letter-spacing="6">COMIDA</text>
+    <path d="M420 140 L 580 140" stroke="#F2703D" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    
+    <circle cx="500" cy="377" r="219" fill="url(#glow-f)"/>
+    <rect x="152" y="144" width="696" height="466" rx="108" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="164" y="156" width="672" height="442" rx="98" fill="#FFFFFF" opacity="0.94"/>
+    <g transform="translate(500 376) scale(0.95) translate(-200 -200)">
+  <ellipse cx="200" cy="366" rx="124" ry="14" fill="#000" opacity="0.07"/>
+  <path d="M70 300 L70 202 Q70 116 200 116 Q330 116 330 202 L330 300 Z" fill="#C98A4B" stroke="#A06830" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M70 202 Q70 116 200 116 Q330 116 330 202 Q200 240 70 202 Z" fill="#DBA268"/>
+  <path d="M132 168 Q146 148 166 144 M196 156 Q210 136 230 132 M258 168 Q272 148 292 144" fill="none" stroke="#A06830" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  
+    <circle cx="173" cy="254" r="11" fill="#2E2A3B"/>
+    <circle cx="227" cy="254" r="11" fill="#2E2A3B"/>
+    <circle cx="176.3" cy="250.48" r="3.52" fill="#FFFFFF"/>
+    <circle cx="230.3" cy="250.48" r="3.52" fill="#FFFFFF"/>
+    <path d="M174 294 Q 200 316 226 294" fill="none" stroke="#2E2A3B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    
+    <text x="500.00" y="620.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="19" fill="#A8431A" text-anchor="middle" letter-spacing="5" fill-opacity="0.75">PORTUGUÊS</text>
+    <text x="500.00" y="694.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="76" fill="#2E2A3B" text-anchor="middle">Pão</text>
+    
+      <rect x="130" y="729" width="46" height="29" rx="14" fill="#F2703D" />
+      <text x="153.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="192.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Bread</text>
+      <rect x="472" y="729" width="46" height="29" rx="14" fill="#F2703D" />
+      <text x="495.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="534.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Pan</text>
+      <rect x="130" y="793" width="46" height="29" rx="14" fill="#F2703D" />
+      <text x="153.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="192.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Pain</text>
+      <rect x="472" y="793" width="46" height="29" rx="14" fill="#F2703D" />
+      <text x="495.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="534.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Brot</text>
+  </svg>

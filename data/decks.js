@@ -10,6 +10,9 @@ const PALETTES = {
   shapes:   { bg1: '#ECF9F1', bg2: '#D2EFDF', accent: '#3FA96B', accentDark: '#1F7346' },
   fruits:   { bg1: '#FFF0F4', bg2: '#FFD9E3', accent: '#E8557A', accentDark: '#A62B4C' },
   vehicles: { bg1: '#EEF1FF', bg2: '#D9E0FF', accent: '#5B6BD6', accentDark: '#2F3C99' },
+  clothes:  { bg1: '#EAF8F8', bg2: '#CFF0F0', accent: '#2FA8A8', accentDark: '#156F6F' },
+  food:     { bg1: '#FFF1EC', bg2: '#FFDCCF', accent: '#F2703D', accentDark: '#A8431A' },
+  sea:      { bg1: '#E8F7FB', bg2: '#C7ECF5', accent: '#2C9BB8', accentDark: '#135C70' },
 };
 
 const item = (id, pt, en, es, fr, de, extra = {}) => ({ id, pt, en, es, fr, de, ...extra });
@@ -53,6 +56,46 @@ const VEHICLES = [
   item('tractor', 'Trator', 'Tractor', 'Tractor', 'Tracteur', 'Traktor'),
 ];
 
+
+const CLOTHES = [
+  item('tshirt', 'Camisola', 'T-shirt', 'Camiseta', 'T-shirt', 'T-Shirt'),
+  item('pants', 'Calças', 'Trousers', 'Pantalones', 'Pantalon', 'Hose'),
+  item('dress', 'Vestido', 'Dress', 'Vestido', 'Robe', 'Kleid'),
+  item('skirt', 'Saia', 'Skirt', 'Falda', 'Jupe', 'Rock'),
+  item('shoes', 'Sapatos', 'Shoes', 'Zapatos', 'Chaussures', 'Schuhe'),
+  item('socks', 'Meias', 'Socks', 'Calcetines', 'Chaussettes', 'Socken'),
+  item('hat', 'Chapéu', 'Hat', 'Sombrero', 'Chapeau', 'Hut'),
+  item('coat', 'Casaco', 'Coat', 'Abrigo', 'Manteau', 'Mantel'),
+  item('gloves', 'Luvas', 'Gloves', 'Guantes', 'Gants', 'Handschuhe'),
+  item('scarf', 'Cachecol', 'Scarf', 'Bufanda', 'Écharpe', 'Schal'),
+];
+
+const FOOD = [
+  item('bread', 'Pão', 'Bread', 'Pan', 'Pain', 'Brot'),
+  item('cheese', 'Queijo', 'Cheese', 'Queso', 'Fromage', 'Käse'),
+  item('egg', 'Ovo', 'Egg', 'Huevo', 'Œuf', 'Ei'),
+  item('cake', 'Bolo', 'Cake', 'Pastel', 'Gâteau', 'Kuchen'),
+  item('icecream', 'Gelado', 'Ice cream', 'Helado', 'Glace', 'Eis'),
+  item('pizza', 'Pizza', 'Pizza', 'Pizza', 'Pizza', 'Pizza'),
+  item('soup', 'Sopa', 'Soup', 'Sopa', 'Soupe', 'Suppe'),
+  item('cookie', 'Bolacha', 'Cookie', 'Galleta', 'Biscuit', 'Keks'),
+  item('chocolate', 'Chocolate', 'Chocolate', 'Chocolate', 'Chocolat', 'Schokolade'),
+  item('milk', 'Leite', 'Milk', 'Leche', 'Lait', 'Milch'),
+];
+
+const SEA = [
+  item('octopus', 'Polvo', 'Octopus', 'Pulpo', 'Poulpe', 'Oktopus'),
+  item('dolphin', 'Golfinho', 'Dolphin', 'Delfín', 'Dauphin', 'Delfin'),
+  item('whale', 'Baleia', 'Whale', 'Ballena', 'Baleine', 'Wal'),
+  item('shark', 'Tubarão', 'Shark', 'Tiburón', 'Requin', 'Hai'),
+  item('crab', 'Caranguejo', 'Crab', 'Cangrejo', 'Crabe', 'Krebs'),
+  item('starfish', 'Estrela-do-mar', 'Starfish', 'Estrella de mar', 'Étoile de mer', 'Seestern'),
+  item('seahorse', 'Cavalo-marinho', 'Seahorse', 'Caballito de mar', 'Hippocampe', 'Seepferdchen'),
+  item('jellyfish', 'Medusa', 'Jellyfish', 'Medusa', 'Méduse', 'Qualle'),
+  item('shrimp', 'Camarão', 'Shrimp', 'Gamba', 'Crevette', 'Garnele'),
+  item('seal', 'Foca', 'Seal', 'Foca', 'Phoque', 'Robbe'),
+];
+
 const DECKS = [
   {
     id: 'animals', label: 'Animais', kind: 'animals', art: 'animals',
@@ -83,6 +126,21 @@ const DECKS = [
     id: 'vehicles', label: 'Veículos', kind: 'items', art: 'vehicles',
     palette: PALETTES.vehicles, items: VEHICLES,
     back: { type: 'vehicle', id: 'car', scale: 0.9 },
+  },
+  {
+    id: 'clothes', label: 'Roupas', kind: 'items', art: 'clothes',
+    palette: PALETTES.clothes, items: CLOTHES,
+    back: { type: 'clothes', id: 'hat', scale: 0.95 },
+  },
+  {
+    id: 'food', label: 'Comida', kind: 'items', art: 'food',
+    palette: PALETTES.food, items: FOOD,
+    back: { type: 'food', id: 'icecream', scale: 0.95 },
+  },
+  {
+    id: 'sea', label: 'Animais do mar', kind: 'items', art: 'sea',
+    palette: PALETTES.sea, items: SEA,
+    back: { type: 'sea', id: 'starfish', scale: 0.95 },
   },
 ];
 

@@ -14,8 +14,11 @@ quatro — inglês, espanhol, francês e alemão — aparecem em segundo plano, 
 | Formas | 10 |
 | Frutas | 10 |
 | Veículos | 10 |
+| Roupas | 10 |
+| Comida | 10 |
+| Animais do mar | 10 |
 
-**Total: 71 cartões.**
+**Total: 101 cartões.**
 
 ## Como está organizado cada cartão
 
@@ -37,7 +40,7 @@ da linha de corte, por isso um corte ligeiramente torto não estraga o cartão.
 
 | Ficheiro | O que é |
 |---|---|
-| `cartoes-para-imprimir.pdf` | **Ficheiro principal de impressão.** 28 páginas A4 em tamanho real: cada página de frente é seguida da sua página de verso, com o mesmo número de cartões. |
+| `cartoes-para-imprimir.pdf` | **Ficheiro principal de impressão.** 40 páginas A4 em tamanho real: cada página de frente é seguida da sua página de verso, com o mesmo número de cartões. |
 | `como-jogar-5-linguas.pdf` | Jogos e instruções de impressão, uma página por língua (português primeiro). |
 | `out/folha-<baralho>-A4.png` | Pré-visualização de cada baralho numa folha A4 (não usar para imprimir). |
 | `out/preview-<baralho>.png` | Todos os cartões de um baralho de uma só vez. |

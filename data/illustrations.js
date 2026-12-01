@@ -3,6 +3,7 @@
 // body, paws and species-specific features so they read at a glance.
 
 const { FRUITS, VEHICLES, SHAPE_DRAWINGS } = require('./illustrations-extra');
+const { CLOTHES, FOOD, SEA } = require('./illustrations-more');
 const shape = SHAPE_DRAWINGS.shape;
 
 const INK = '#2E2A3B';
@@ -549,6 +550,9 @@ const ILLUSTRATIONS = {
   animals: ANIMAL_DRAWINGS,
   shapes: (it) => shape(it.id, it.fill),
   fruits: FRUITS,
+  clothes: CLOTHES,
+  food: FOOD,
+  sea: SEA,
   vehicles: VEHICLES,
   colorBlob,
   countDots,
