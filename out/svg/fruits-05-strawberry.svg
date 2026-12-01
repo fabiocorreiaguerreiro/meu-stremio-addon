@@ -1,0 +1,55 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFF0F4"/>
+      <stop offset="1" stop-color="#FFD9E3"/>
+    </linearGradient>
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8557A"/>
+      <stop offset="1" stop-color="#A62B4C"/>
+    </linearGradient>
+    <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#bg-f)"/>
+    <circle cx="86" cy="322" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="130" cy="520" r="5" fill="#A62B4C" opacity="0.35"/><circle cx="74" cy="640" r="6" fill="#E8557A" opacity="0.35"/><circle cx="912" cy="336" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="956" cy="520" r="7" fill="#A62B4C" opacity="0.35"/><circle cx="886" cy="636" r="5" fill="#E8557A" opacity="0.35"/><circle cx="140" cy="420" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="920" cy="420" r="4" fill="#A62B4C" opacity="0.35"/>
+    
+    <text x="500.00" y="122.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#A62B4C" text-anchor="middle" letter-spacing="6">FRUTAS</text>
+    <path d="M420 140 L 580 140" stroke="#E8557A" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    
+    <circle cx="500" cy="377" r="219" fill="url(#glow-f)"/>
+    <rect x="152" y="144" width="696" height="466" rx="108" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="164" y="156" width="672" height="442" rx="98" fill="#FFFFFF" opacity="0.94"/>
+    <g transform="translate(500 376) scale(0.95) translate(-200 -200)">
+  <ellipse cx="200" cy="372" rx="104" ry="14" fill="#000" opacity="0.07"/>
+  <path d="M200 352 C 118 320 74 250 86 190 C 98 132 150 112 200 132 C 250 112 302 132 314 190 C 326 250 282 320 200 352 Z" fill="#E8557A"/>
+  <path d="M200 356 C 168 344 142 320 128 292" fill="none" stroke="#E8557A" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="266.0" cy="232.0" r="4.5" fill="#FFE3A8"/><circle cx="250.6" cy="271.9" r="4.5" fill="#FFE3A8"/><circle cx="211.5" cy="293.1" r="4.5" fill="#FFE3A8"/><circle cx="167.0" cy="285.7" r="4.5" fill="#FFE3A8"/><circle cx="138.0" cy="253.2" r="4.5" fill="#FFE3A8"/><circle cx="138.0" cy="210.8" r="4.5" fill="#FFE3A8"/><circle cx="167.0" cy="178.3" r="4.5" fill="#FFE3A8"/><circle cx="211.5" cy="170.9" r="4.5" fill="#FFE3A8"/><circle cx="250.6" cy="192.1" r="4.5" fill="#FFE3A8"/>
+  <path d="M200 132 Q 148 128 130 96 Q 176 78 200 106 Q 224 78 270 96 Q 252 128 200 132 Z" fill="#5FB65B"/>
+  
+    <circle cx="172" cy="214" r="11" fill="#2E2A3B"/>
+    <circle cx="228" cy="214" r="11" fill="#2E2A3B"/>
+    <circle cx="175.3" cy="210.48" r="3.52" fill="#FFFFFF"/>
+    <circle cx="231.3" cy="210.48" r="3.52" fill="#FFFFFF"/>
+    <path d="M174 254 Q 200 276 226 254" fill="none" stroke="#2E2A3B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    
+    <text x="500.00" y="620.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="19" fill="#A62B4C" text-anchor="middle" letter-spacing="5" fill-opacity="0.75">PORTUGUÊS</text>
+    <text x="500.00" y="694.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="76" fill="#2E2A3B" text-anchor="middle">Morango</text>
+    
+      <rect x="130" y="729" width="46" height="29" rx="14" fill="#E8557A" />
+      <text x="153.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="192.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Strawberry</text>
+      <rect x="472" y="729" width="46" height="29" rx="14" fill="#E8557A" />
+      <text x="495.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="534.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Fresa</text>
+      <rect x="130" y="793" width="46" height="29" rx="14" fill="#E8557A" />
+      <text x="153.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="192.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Fraise</text>
+      <rect x="472" y="793" width="46" height="29" rx="14" fill="#E8557A" />
+      <text x="495.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="534.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Erdbeere</text>
+  </svg>

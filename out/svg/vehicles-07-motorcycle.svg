@@ -1,0 +1,58 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#EEF1FF"/>
+      <stop offset="1" stop-color="#D9E0FF"/>
+    </linearGradient>
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B6BD6"/>
+      <stop offset="1" stop-color="#2F3C99"/>
+    </linearGradient>
+    <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#bg-f)"/>
+    <circle cx="86" cy="322" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="130" cy="520" r="5" fill="#2F3C99" opacity="0.35"/><circle cx="74" cy="640" r="6" fill="#5B6BD6" opacity="0.35"/><circle cx="912" cy="336" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="956" cy="520" r="7" fill="#2F3C99" opacity="0.35"/><circle cx="886" cy="636" r="5" fill="#5B6BD6" opacity="0.35"/><circle cx="140" cy="420" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="920" cy="420" r="4" fill="#2F3C99" opacity="0.35"/>
+    
+    <text x="500.00" y="122.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2F3C99" text-anchor="middle" letter-spacing="6">VEÍCULOS</text>
+    <path d="M420 140 L 580 140" stroke="#5B6BD6" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    
+    <circle cx="500" cy="377" r="219" fill="url(#glow-f)"/>
+    <rect x="152" y="144" width="696" height="466" rx="108" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="164" y="156" width="672" height="442" rx="98" fill="#FFFFFF" opacity="0.94"/>
+    <g transform="translate(500 376) scale(0.95) translate(-200 -200)">
+  <ellipse cx="200" cy="372" rx="130" ry="14" fill="#000" opacity="0.07"/>
+  <circle cx="120" cy="288" r="56" fill="none" stroke="#2E2A3B" stroke-width="12"/>
+  <circle cx="288" cy="288" r="56" fill="none" stroke="#2E2A3B" stroke-width="12"/>
+  <path d="M120 288 L164 208 L240 208 L288 288" fill="none" stroke="#E8557A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 208 L214 168 L262 176" fill="none" stroke="#E8557A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="196" y="146" width="94" height="42" rx="20" fill="#E8557A"/>
+  <path d="M120 288 L96 246 L140 236" fill="none" stroke="#2E2A3B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="200" cy="190" r="12" fill="#F7C331"/>
+  
+    <circle cx="216" cy="168" r="8" fill="#2E2A3B"/>
+    <circle cx="256" cy="168" r="8" fill="#2E2A3B"/>
+    <circle cx="218.4" cy="165.44" r="2.56" fill="#FFFFFF"/>
+    <circle cx="258.4" cy="165.44" r="2.56" fill="#FFFFFF"/>
+    <path d="M210 208 Q 236 230 262 208" fill="none" stroke="#2E2A3B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    
+    <text x="500.00" y="620.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="19" fill="#2F3C99" text-anchor="middle" letter-spacing="5" fill-opacity="0.75">PORTUGUÊS</text>
+    <text x="500.00" y="694.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="76" fill="#2E2A3B" text-anchor="middle">Mota</text>
+    
+      <rect x="130" y="729" width="46" height="29" rx="14" fill="#5B6BD6" />
+      <text x="153.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="192.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Motorcycle</text>
+      <rect x="472" y="729" width="46" height="29" rx="14" fill="#5B6BD6" />
+      <text x="495.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="534.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Moto</text>
+      <rect x="130" y="793" width="46" height="29" rx="14" fill="#5B6BD6" />
+      <text x="153.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="192.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Moto</text>
+      <rect x="472" y="793" width="46" height="29" rx="14" fill="#5B6BD6" />
+      <text x="495.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="534.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Motorrad</text>
+  </svg>

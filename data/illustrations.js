@@ -2,6 +2,9 @@
 // 400 x 400 box (origin top-left). Animals are full "bust" characters with a
 // body, paws and species-specific features so they read at a glance.
 
+const { FRUITS, VEHICLES, SHAPE_DRAWINGS } = require('./illustrations-extra');
+const shape = SHAPE_DRAWINGS.shape;
+
 const INK = '#2E2A3B';
 
 const ink = (w = 9, color = INK) =>
@@ -544,6 +547,9 @@ function starBadge(color = '#F7C331') {
 
 const ILLUSTRATIONS = {
   animals: ANIMAL_DRAWINGS,
+  shapes: (it) => shape(it.id, it.fill),
+  fruits: FRUITS,
+  vehicles: VEHICLES,
   colorBlob,
   countDots,
   starBadge,

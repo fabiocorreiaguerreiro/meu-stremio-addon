@@ -1,0 +1,51 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#ECF9F1"/>
+      <stop offset="1" stop-color="#D2EFDF"/>
+    </linearGradient>
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3FA96B"/>
+      <stop offset="1" stop-color="#1F7346"/>
+    </linearGradient>
+    <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#bg-f)"/>
+    <circle cx="86" cy="322" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="130" cy="520" r="5" fill="#1F7346" opacity="0.35"/><circle cx="74" cy="640" r="6" fill="#3FA96B" opacity="0.35"/><circle cx="912" cy="336" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="956" cy="520" r="7" fill="#1F7346" opacity="0.35"/><circle cx="886" cy="636" r="5" fill="#3FA96B" opacity="0.35"/><circle cx="140" cy="420" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="920" cy="420" r="4" fill="#1F7346" opacity="0.35"/>
+    
+    <text x="500.00" y="122.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#1F7346" text-anchor="middle" letter-spacing="6">FORMAS</text>
+    <path d="M420 140 L 580 140" stroke="#3FA96B" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    
+    <circle cx="500" cy="377" r="219" fill="url(#glow-f)"/>
+    <rect x="152" y="144" width="696" height="466" rx="108" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="164" y="156" width="672" height="442" rx="98" fill="#FFFFFF" opacity="0.94"/>
+    <g transform="translate(500 376) scale(0.95) translate(-200 -200)"><ellipse cx="200" cy="368" rx="120" ry="14" fill="#000" opacity="0.07"/><ellipse cx="200" cy="196" rx="156" ry="104" fill="#46B3C9"/>
+    <path d="M82 124 Q 112 82 166 78"
+      fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <circle cx="173" cy="186" r="11" fill="#FFFFFF"/>
+    <circle cx="227" cy="186" r="11" fill="#FFFFFF"/>
+    <circle cx="176.3" cy="182.48" r="3.52" fill="#2E2A3B"/>
+    <circle cx="230.3" cy="182.48" r="3.52" fill="#2E2A3B"/>
+    <path d="M174 226 Q 200 248 226 226" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    
+    <text x="500.00" y="620.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="19" fill="#1F7346" text-anchor="middle" letter-spacing="5" fill-opacity="0.75">PORTUGUÊS</text>
+    <text x="500.00" y="694.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="76" fill="#2E2A3B" text-anchor="middle">Oval</text>
+    
+      <rect x="130" y="729" width="46" height="29" rx="14" fill="#3FA96B" />
+      <text x="153.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="192.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Oval</text>
+      <rect x="472" y="729" width="46" height="29" rx="14" fill="#3FA96B" />
+      <text x="495.00" y="750.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="534.00" y="754.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Óvalo</text>
+      <rect x="130" y="793" width="46" height="29" rx="14" fill="#3FA96B" />
+      <text x="153.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="192.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Ovale</text>
+      <rect x="472" y="793" width="46" height="29" rx="14" fill="#3FA96B" />
+      <text x="495.00" y="814.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="534.00" y="818.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="34" fill="#2E2A3B" text-anchor="start">Oval</text>
+  </svg>

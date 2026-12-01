@@ -1,0 +1,41 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-b" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#EEF1FF"/>
+      <stop offset="1" stop-color="#D9E0FF"/>
+    </linearGradient>
+    <linearGradient id="band-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B6BD6"/>
+      <stop offset="1" stop-color="#2F3C99"/>
+    </linearGradient>
+    <radialGradient id="glow-b" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#band-b)"/>
+    <g opacity="0.14">
+      <circle cx="60" cy="60" r="40" fill="#FFFFFF"/><circle cx="240" cy="60" r="40" fill="#FFFFFF"/><circle cx="420" cy="60" r="40" fill="#FFFFFF"/><circle cx="600" cy="60" r="40" fill="#FFFFFF"/><circle cx="780" cy="60" r="40" fill="#FFFFFF"/><circle cx="960" cy="60" r="40" fill="#FFFFFF"/><circle cx="60" cy="240" r="40" fill="#FFFFFF"/><circle cx="240" cy="240" r="40" fill="#FFFFFF"/><circle cx="420" cy="240" r="40" fill="#FFFFFF"/><circle cx="600" cy="240" r="40" fill="#FFFFFF"/><circle cx="780" cy="240" r="40" fill="#FFFFFF"/><circle cx="960" cy="240" r="40" fill="#FFFFFF"/><circle cx="60" cy="420" r="40" fill="#FFFFFF"/><circle cx="240" cy="420" r="40" fill="#FFFFFF"/><circle cx="420" cy="420" r="40" fill="#FFFFFF"/><circle cx="600" cy="420" r="40" fill="#FFFFFF"/><circle cx="780" cy="420" r="40" fill="#FFFFFF"/><circle cx="960" cy="420" r="40" fill="#FFFFFF"/><circle cx="60" cy="600" r="40" fill="#FFFFFF"/><circle cx="240" cy="600" r="40" fill="#FFFFFF"/><circle cx="420" cy="600" r="40" fill="#FFFFFF"/><circle cx="600" cy="600" r="40" fill="#FFFFFF"/><circle cx="780" cy="600" r="40" fill="#FFFFFF"/><circle cx="960" cy="600" r="40" fill="#FFFFFF"/><circle cx="60" cy="780" r="40" fill="#FFFFFF"/><circle cx="240" cy="780" r="40" fill="#FFFFFF"/><circle cx="420" cy="780" r="40" fill="#FFFFFF"/><circle cx="600" cy="780" r="40" fill="#FFFFFF"/><circle cx="780" cy="780" r="40" fill="#FFFFFF"/><circle cx="960" cy="780" r="40" fill="#FFFFFF"/><circle cx="60" cy="960" r="40" fill="#FFFFFF"/><circle cx="240" cy="960" r="40" fill="#FFFFFF"/><circle cx="420" cy="960" r="40" fill="#FFFFFF"/><circle cx="600" cy="960" r="40" fill="#FFFFFF"/><circle cx="780" cy="960" r="40" fill="#FFFFFF"/><circle cx="960" cy="960" r="40" fill="#FFFFFF"/>
+    </g>
+    <rect x="96" y="96" width="808" height="808" rx="160" fill="#FFFFFF" opacity="0.16"/>
+    <circle cx="500" cy="500" r="296" fill="#FFFFFF" opacity="0.95"/>
+    <g transform="translate(500 486) scale(0.9) translate(-200 -200)">
+  <ellipse cx="200" cy="366" rx="130" ry="14" fill="#000" opacity="0.07"/>
+  <path d="M56 296 L56 246 Q56 228 78 224 L124 218 L168 152 Q180 136 202 136 L258 136 Q280 136 292 152 L330 216 L352 222 Q372 228 372 248 L372 296 Z" fill="#E8402A"/>
+  <path d="M186 158 L216 158 L216 214 L152 214 Z" fill="#CFE7F7"/>
+  <path d="M234 158 L262 158 Q272 158 278 168 L296 212 L234 212 Z" fill="#CFE7F7"/>
+  <path d="M56 246 L372 246" fill="none" stroke="#B3281A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <circle cx="126" cy="300" r="34" fill="#2E2A3B"/>
+  <circle cx="126" cy="300" r="16.32" fill="#DDE3EA"/>
+  <circle cx="302" cy="300" r="34" fill="#2E2A3B"/>
+  <circle cx="302" cy="300" r="16.32" fill="#DDE3EA"/>
+  
+  <circle cx="340" cy="268" r="9" fill="#FFFFFF"/>
+  <circle cx="314" cy="268" r="9" fill="#FFFFFF"/>
+  <path d="M302 294 Q 321 308 334 294" fill="none" stroke="#2E2A3B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="348" y="252" width="18" height="12" rx="5" fill="#F7C331"/></g>
+    <text x="500.00" y="872.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="40" fill="#FFFFFF" text-anchor="middle" letter-spacing="8" fill-opacity="0.95">VEÍCULOS</text>
+  </svg>

@@ -1,0 +1,37 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-b" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFF0F4"/>
+      <stop offset="1" stop-color="#FFD9E3"/>
+    </linearGradient>
+    <linearGradient id="band-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8557A"/>
+      <stop offset="1" stop-color="#A62B4C"/>
+    </linearGradient>
+    <radialGradient id="glow-b" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#band-b)"/>
+    <g opacity="0.14">
+      <circle cx="60" cy="60" r="40" fill="#FFFFFF"/><circle cx="240" cy="60" r="40" fill="#FFFFFF"/><circle cx="420" cy="60" r="40" fill="#FFFFFF"/><circle cx="600" cy="60" r="40" fill="#FFFFFF"/><circle cx="780" cy="60" r="40" fill="#FFFFFF"/><circle cx="960" cy="60" r="40" fill="#FFFFFF"/><circle cx="60" cy="240" r="40" fill="#FFFFFF"/><circle cx="240" cy="240" r="40" fill="#FFFFFF"/><circle cx="420" cy="240" r="40" fill="#FFFFFF"/><circle cx="600" cy="240" r="40" fill="#FFFFFF"/><circle cx="780" cy="240" r="40" fill="#FFFFFF"/><circle cx="960" cy="240" r="40" fill="#FFFFFF"/><circle cx="60" cy="420" r="40" fill="#FFFFFF"/><circle cx="240" cy="420" r="40" fill="#FFFFFF"/><circle cx="420" cy="420" r="40" fill="#FFFFFF"/><circle cx="600" cy="420" r="40" fill="#FFFFFF"/><circle cx="780" cy="420" r="40" fill="#FFFFFF"/><circle cx="960" cy="420" r="40" fill="#FFFFFF"/><circle cx="60" cy="600" r="40" fill="#FFFFFF"/><circle cx="240" cy="600" r="40" fill="#FFFFFF"/><circle cx="420" cy="600" r="40" fill="#FFFFFF"/><circle cx="600" cy="600" r="40" fill="#FFFFFF"/><circle cx="780" cy="600" r="40" fill="#FFFFFF"/><circle cx="960" cy="600" r="40" fill="#FFFFFF"/><circle cx="60" cy="780" r="40" fill="#FFFFFF"/><circle cx="240" cy="780" r="40" fill="#FFFFFF"/><circle cx="420" cy="780" r="40" fill="#FFFFFF"/><circle cx="600" cy="780" r="40" fill="#FFFFFF"/><circle cx="780" cy="780" r="40" fill="#FFFFFF"/><circle cx="960" cy="780" r="40" fill="#FFFFFF"/><circle cx="60" cy="960" r="40" fill="#FFFFFF"/><circle cx="240" cy="960" r="40" fill="#FFFFFF"/><circle cx="420" cy="960" r="40" fill="#FFFFFF"/><circle cx="600" cy="960" r="40" fill="#FFFFFF"/><circle cx="780" cy="960" r="40" fill="#FFFFFF"/><circle cx="960" cy="960" r="40" fill="#FFFFFF"/>
+    </g>
+    <rect x="96" y="96" width="808" height="808" rx="160" fill="#FFFFFF" opacity="0.16"/>
+    <circle cx="500" cy="500" r="296" fill="#FFFFFF" opacity="0.95"/>
+    <g transform="translate(500 486) scale(0.92) translate(-200 -200)">
+  <ellipse cx="200" cy="372" rx="112" ry="14" fill="#000" opacity="0.07"/>
+  <path d="M200 348 C 92 306 52 240 60 178 C 68 118 128 96 200 128 C 272 96 332 118 340 178 C 348 240 308 306 200 348 Z" fill="#E8402A"/>
+  <path d="M168 122 Q 132 150 130 196" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+  <path d="M200 132 Q 198 88 214 62" fill="none" stroke="#7A4A2B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212 86 Q 244 60 276 74 Q 258 106 216 96 Z" fill="#5FB65B"/>
+  
+    <circle cx="170" cy="214" r="12" fill="#2E2A3B"/>
+    <circle cx="230" cy="214" r="12" fill="#2E2A3B"/>
+    <circle cx="173.6" cy="210.16" r="3.84" fill="#FFFFFF"/>
+    <circle cx="233.6" cy="210.16" r="3.84" fill="#FFFFFF"/>
+    <path d="M174 254 Q 200 276 226 254" fill="none" stroke="#2E2A3B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="500.00" y="872.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="40" fill="#FFFFFF" text-anchor="middle" letter-spacing="8" fill-opacity="0.95">FRUTAS</text>
+  </svg>
