@@ -1,0 +1,66 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFF3D6"/>
+      <stop offset="1" stop-color="#FFE1B0"/>
+    </linearGradient>
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F79B3A"/>
+      <stop offset="1" stop-color="#C46A14"/>
+    </linearGradient>
+    <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#bg-f)"/>
+    <circle cx="90" cy="300" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="140" cy="520" r="5" fill="#C46A14" opacity="0.35"/><circle cx="78" cy="640" r="6" fill="#F79B3A" opacity="0.35"/><circle cx="905" cy="330" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="950" cy="470" r="7" fill="#C46A14" opacity="0.35"/><circle cx="880" cy="600" r="5" fill="#F79B3A" opacity="0.35"/><circle cx="120" cy="400" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="915" cy="380" r="4" fill="#C46A14" opacity="0.35"/>
+    <!-- title chip -->
+    <rect x="300" y="44" width="400" height="86" rx="43" fill="#FFFFFF" opacity="0.95"/>
+    <text x="500.00" y="102.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="50" fill="#C46A14" text-anchor="middle">Animals</text>
+    
+    
+    <circle cx="500" cy="450" r="270" fill="url(#glow-f)"/>
+    <rect x="150" y="206" width="700" height="540" rx="116" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="162" y="218" width="676" height="516" rx="106" fill="#FFFFFF" opacity="0.92"/>
+    <g transform="translate(500 470) scale(0.80) translate(-200 -200)">
+  <ellipse cx="200" cy="368" rx="120" ry="16" fill="#000" opacity="0.08"/>
+  <path d="M120 214 Q 86 150 122 118 Q 150 98 168 132 Q 176 168 168 200 Z" fill="#6B4630"/>
+  <path d="M280 214 Q 314 150 278 118 Q 250 98 232 132 Q 224 168 232 200 Z" fill="#6B4630"/>
+  <ellipse cx="200" cy="248" rx="118" ry="124" fill="#B97E4E"/>
+  <path d="M200 132 Q 240 156 248 214 Q 236 178 200 174 Q 164 178 152 214 Q 160 156 200 132 Z" fill="#D9A374" opacity="0.85"/>
+  <path d="M170 140 Q 180 112 200 110 Q 220 112 230 140 Q 214 128 200 128 Q 186 128 170 140 Z" fill="#F2E4D6"/>
+  <ellipse cx="200" cy="302" rx="78" ry="72" fill="#DFB08A"/>
+  
+    <circle cx="163" cy="228" r="13" fill="#2E2A3B"/>
+    <circle cx="237" cy="228" r="13" fill="#2E2A3B"/>
+    <circle cx="167.16" cy="223.58" r="4.68" fill="#FFFFFF"/>
+    <circle cx="241.16" cy="223.58" r="4.68" fill="#FFFFFF"/>
+  <ellipse cx="180" cy="306" rx="9" ry="14" fill="#2E2A3B"/>
+  <ellipse cx="220" cy="306" rx="9" ry="14" fill="#2E2A3B"/>
+  <path d="M180 338 Q 200 354 220 338" fill="none" stroke="#2E2A3B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  
+    <circle cx="96" cy="274" r="15" fill="#E8836A" opacity="0.55"/>
+    <circle cx="304" cy="274" r="15" fill="#E8836A" opacity="0.55"/>
+  <circle cx="200" cy="158" r="10" fill="#F7C331"/>
+  <path d="M200 158 Q 188 154 180 162 M 200 158 Q 212 154 220 162" fill="none" stroke="#B98A12" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g transform="translate(0 800)">
+      <rect x="114" y="-25" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="-2.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="226.00" y="0.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Horse</text>
+      <rect x="114" y="14" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="37.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">PT</text>
+      <text x="226.00" y="39.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Cavalo</text>
+      <rect x="114" y="53" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="76.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="226.00" y="78.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Caballo</text>
+      <rect x="114" y="92" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="115.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="226.00" y="117.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Cheval</text>
+      <rect x="114" y="131" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="154.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="226.00" y="156.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Pferd</text></g>
+    <text x="500.00" y="992.00" font-family="Inter-Bold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#8A8195" text-anchor="middle">Neigh · Hiin · Iiiih · Hiiii · Wieher</text>
+  </svg>

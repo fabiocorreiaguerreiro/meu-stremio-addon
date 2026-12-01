@@ -1,0 +1,68 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFF3D6"/>
+      <stop offset="1" stop-color="#FFE1B0"/>
+    </linearGradient>
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F79B3A"/>
+      <stop offset="1" stop-color="#C46A14"/>
+    </linearGradient>
+    <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#bg-f)"/>
+    <circle cx="90" cy="300" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="140" cy="520" r="5" fill="#C46A14" opacity="0.35"/><circle cx="78" cy="640" r="6" fill="#F79B3A" opacity="0.35"/><circle cx="905" cy="330" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="950" cy="470" r="7" fill="#C46A14" opacity="0.35"/><circle cx="880" cy="600" r="5" fill="#F79B3A" opacity="0.35"/><circle cx="120" cy="400" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="915" cy="380" r="4" fill="#C46A14" opacity="0.35"/>
+    <!-- title chip -->
+    <rect x="300" y="44" width="400" height="86" rx="43" fill="#FFFFFF" opacity="0.95"/>
+    <text x="500.00" y="102.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="50" fill="#C46A14" text-anchor="middle">Animals</text>
+    
+    
+    <circle cx="500" cy="450" r="270" fill="url(#glow-f)"/>
+    <rect x="150" y="206" width="700" height="540" rx="116" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="162" y="218" width="676" height="516" rx="106" fill="#FFFFFF" opacity="0.92"/>
+    <g transform="translate(500 470) scale(0.80) translate(-200 -200)">
+  <ellipse cx="200" cy="368" rx="132" ry="16" fill="#000" opacity="0.08"/>
+  <path d="M104 186 Q 54 118 92 82 Q 132 58 152 104 Q 166 146 158 176 Z" fill="#7A4E30"/>
+  <path d="M296 186 Q 346 118 308 82 Q 268 58 248 104 Q 234 146 242 176 Z" fill="#7A4E30"/>
+  <path d="M200 92 Q 300 98 314 214 Q 320 318 200 348 Q 80 318 86 214 Q 100 98 200 92 Z" fill="#DE9E5F"/>
+  <path d="M200 96 L 200 232" fill="none" stroke="#C9854A" stroke-width="0"/>
+  <ellipse cx="200" cy="286" rx="92" ry="66" fill="#FBE3C6"/>
+  <path d="M200 100 Q 160 156 176 214 Q 200 196 224 214 Q 240 156 200 100 Z" fill="#F4C48C"/>
+  
+    <circle cx="158" cy="206" r="15" fill="#2E2A3B"/>
+    <circle cx="242" cy="206" r="15" fill="#2E2A3B"/>
+    <circle cx="162.8" cy="200.9" r="5.3999999999999995" fill="#FFFFFF"/>
+    <circle cx="246.8" cy="200.9" r="5.3999999999999995" fill="#FFFFFF"/>
+  
+    <circle cx="88" cy="250" r="15" fill="#F58CA8" opacity="0.55"/>
+    <circle cx="312" cy="250" r="15" fill="#F58CA8" opacity="0.55"/>
+  <ellipse cx="200" cy="250" rx="27" ry="20" fill="#2E2A3B"/>
+  <path d="M200 270 L 200 290" fill="none" stroke="#2E2A3B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 290 Q 182 312 164 298" fill="none" stroke="#2E2A3B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 290 Q 218 312 236 298" fill="none" stroke="#2E2A3B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M186 312 Q 200 334 214 312 Z" fill="#F27A9A"/>
+  <path d="M168 252 Q 200 268 232 252" fill="none" stroke="#2E2A3B" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <ellipse cx="130" cy="176" rx="16" ry="10" fill="#F4C48C" opacity="0.6" transform="rotate(28 130 176)"/></g>
+    <g transform="translate(0 800)">
+      <rect x="114" y="-25" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="-2.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="226.00" y="0.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Dog</text>
+      <rect x="114" y="14" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="37.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">PT</text>
+      <text x="226.00" y="39.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Cão</text>
+      <rect x="114" y="53" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="76.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="226.00" y="78.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Perro</text>
+      <rect x="114" y="92" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="115.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="226.00" y="117.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Chien</text>
+      <rect x="114" y="131" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="154.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="226.00" y="156.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Hund</text></g>
+    <text x="500.00" y="992.00" font-family="Inter-Bold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#8A8195" text-anchor="middle">Woof woof · Au au · Guau guau · Ouaf ouaf · Wau wau</text>
+  </svg>

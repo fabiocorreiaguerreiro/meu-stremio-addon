@@ -1,0 +1,65 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-f" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFF3D6"/>
+      <stop offset="1" stop-color="#FFE1B0"/>
+    </linearGradient>
+    <linearGradient id="band-f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F79B3A"/>
+      <stop offset="1" stop-color="#C46A14"/>
+    </linearGradient>
+    <radialGradient id="glow-f" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#bg-f)"/>
+    <circle cx="90" cy="300" r="7" fill="#FFFFFF" opacity="0.35"/><circle cx="140" cy="520" r="5" fill="#C46A14" opacity="0.35"/><circle cx="78" cy="640" r="6" fill="#F79B3A" opacity="0.35"/><circle cx="905" cy="330" r="6" fill="#FFFFFF" opacity="0.35"/><circle cx="950" cy="470" r="7" fill="#C46A14" opacity="0.35"/><circle cx="880" cy="600" r="5" fill="#F79B3A" opacity="0.35"/><circle cx="120" cy="400" r="4" fill="#FFFFFF" opacity="0.35"/><circle cx="915" cy="380" r="4" fill="#C46A14" opacity="0.35"/>
+    <!-- title chip -->
+    <rect x="300" y="44" width="400" height="86" rx="43" fill="#FFFFFF" opacity="0.95"/>
+    <text x="500.00" y="102.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="50" fill="#C46A14" text-anchor="middle">Animals</text>
+    
+    
+    <circle cx="500" cy="450" r="270" fill="url(#glow-f)"/>
+    <rect x="150" y="206" width="700" height="540" rx="116" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="162" y="218" width="676" height="516" rx="106" fill="#FFFFFF" opacity="0.92"/>
+    <g transform="translate(500 470) scale(0.80) translate(-200 -200)">
+  <ellipse cx="200" cy="368" rx="120" ry="16" fill="#000" opacity="0.08"/>
+  <ellipse cx="200" cy="236" rx="20" ry="98" fill="#4A4458"/>
+  <circle cx="200" cy="132" r="26" fill="#4A4458"/>
+  <path d="M188 112 Q 168 74 148 66 M 212 112 Q 232 74 252 66" fill="none" stroke="#2E2A3B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="146" cy="64" r="9" fill="#F2739F"/>
+  <circle cx="254" cy="64" r="9" fill="#F2739F"/>
+  <path d="M182 168 Q 116 92 74 148 Q 52 224 176 244 Z" fill="#8E6BC4"/>
+  <path d="M218 168 Q 284 92 326 148 Q 348 224 224 244 Z" fill="#8E6BC4"/>
+  <path d="M180 250 Q 120 258 96 314 Q 148 344 186 292 Z" fill="#3D8EDB"/>
+  <path d="M220 250 Q 280 258 304 314 Q 252 344 214 292 Z" fill="#3D8EDB"/>
+  <circle cx="122" cy="176" r="18" fill="#F7C331"/>
+  <circle cx="278" cy="176" r="18" fill="#F7C331"/>
+  <circle cx="140" cy="300" r="14" fill="#F2739F"/>
+  <circle cx="260" cy="300" r="14" fill="#F2739F"/>
+  
+    <circle cx="200" cy="128" r="0" fill="#2E2A3B"/>
+    <circle cx="200" cy="128" r="0" fill="#2E2A3B"/>
+    <circle cx="200" cy="128" r="0" fill="#FFFFFF"/>
+    <circle cx="200" cy="128" r="0" fill="#FFFFFF"/></g>
+    <g transform="translate(0 800)">
+      <rect x="114" y="-25" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="-2.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">EN</text>
+      <text x="226.00" y="0.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Butterfly</text>
+      <rect x="114" y="14" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="37.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">PT</text>
+      <text x="226.00" y="39.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Borboleta</text>
+      <rect x="114" y="53" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="76.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">ES</text>
+      <text x="226.00" y="78.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Mariposa</text>
+      <rect x="114" y="92" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="115.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">FR</text>
+      <text x="226.00" y="117.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Papillon</text>
+      <rect x="114" y="131" width="56" height="31" rx="15" fill="#F79B3A" />
+      <text x="142.00" y="154.00" font-family="Inter-Black, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="18" fill="#FFFFFF" text-anchor="middle">DE</text>
+      <text x="226.00" y="156.00" font-family="Inter-ExtraBold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="27" fill="#2E2A3B" text-anchor="start">Schmetterling</text></g>
+    <text x="500.00" y="992.00" font-family="Inter-Bold, NotoSansJP-Bold, NotoSansDevanagari-Bold, NotoSansArabic-Bold, NotoSans-Regular" font-size="16" fill="#8A8195" text-anchor="middle">Flutter · Flap flap · Flap flap · Vroum · Flatter</text>
+  </svg>

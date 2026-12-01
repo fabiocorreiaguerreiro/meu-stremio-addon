@@ -1,0 +1,45 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="838.58" height="838.58" viewBox="0 0 1000 1000">
+    
+  <defs>
+    <linearGradient id="bg-b" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFF3D6"/>
+      <stop offset="1" stop-color="#FFE1B0"/>
+    </linearGradient>
+    <linearGradient id="band-b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F79B3A"/>
+      <stop offset="1" stop-color="#C46A14"/>
+    </linearGradient>
+    <radialGradient id="glow-b" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#band-b)"/>
+    <g opacity="0.14">
+      <circle cx="60" cy="60" r="40" fill="#FFFFFF"/><circle cx="240" cy="60" r="40" fill="#FFFFFF"/><circle cx="420" cy="60" r="40" fill="#FFFFFF"/><circle cx="600" cy="60" r="40" fill="#FFFFFF"/><circle cx="780" cy="60" r="40" fill="#FFFFFF"/><circle cx="960" cy="60" r="40" fill="#FFFFFF"/><circle cx="60" cy="240" r="40" fill="#FFFFFF"/><circle cx="240" cy="240" r="40" fill="#FFFFFF"/><circle cx="420" cy="240" r="40" fill="#FFFFFF"/><circle cx="600" cy="240" r="40" fill="#FFFFFF"/><circle cx="780" cy="240" r="40" fill="#FFFFFF"/><circle cx="960" cy="240" r="40" fill="#FFFFFF"/><circle cx="60" cy="420" r="40" fill="#FFFFFF"/><circle cx="240" cy="420" r="40" fill="#FFFFFF"/><circle cx="420" cy="420" r="40" fill="#FFFFFF"/><circle cx="600" cy="420" r="40" fill="#FFFFFF"/><circle cx="780" cy="420" r="40" fill="#FFFFFF"/><circle cx="960" cy="420" r="40" fill="#FFFFFF"/><circle cx="60" cy="600" r="40" fill="#FFFFFF"/><circle cx="240" cy="600" r="40" fill="#FFFFFF"/><circle cx="420" cy="600" r="40" fill="#FFFFFF"/><circle cx="600" cy="600" r="40" fill="#FFFFFF"/><circle cx="780" cy="600" r="40" fill="#FFFFFF"/><circle cx="960" cy="600" r="40" fill="#FFFFFF"/><circle cx="60" cy="780" r="40" fill="#FFFFFF"/><circle cx="240" cy="780" r="40" fill="#FFFFFF"/><circle cx="420" cy="780" r="40" fill="#FFFFFF"/><circle cx="600" cy="780" r="40" fill="#FFFFFF"/><circle cx="780" cy="780" r="40" fill="#FFFFFF"/><circle cx="960" cy="780" r="40" fill="#FFFFFF"/><circle cx="60" cy="960" r="40" fill="#FFFFFF"/><circle cx="240" cy="960" r="40" fill="#FFFFFF"/><circle cx="420" cy="960" r="40" fill="#FFFFFF"/><circle cx="600" cy="960" r="40" fill="#FFFFFF"/><circle cx="780" cy="960" r="40" fill="#FFFFFF"/><circle cx="960" cy="960" r="40" fill="#FFFFFF"/>
+    </g>
+    <rect x="96" y="96" width="808" height="808" rx="160" fill="#FFFFFF" opacity="0.16"/>
+    <circle cx="500" cy="500" r="300" fill="#FFFFFF" opacity="0.94"/>
+    <g transform="translate(500 478) scale(0.95) translate(-200 -200)">
+  <ellipse cx="200" cy="368" rx="120" ry="16" fill="#000" opacity="0.08"/>
+  <ellipse cx="200" cy="236" rx="20" ry="98" fill="#4A4458"/>
+  <circle cx="200" cy="132" r="26" fill="#4A4458"/>
+  <path d="M188 112 Q 168 74 148 66 M 212 112 Q 232 74 252 66" fill="none" stroke="#2E2A3B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="146" cy="64" r="9" fill="#F2739F"/>
+  <circle cx="254" cy="64" r="9" fill="#F2739F"/>
+  <path d="M182 168 Q 116 92 74 148 Q 52 224 176 244 Z" fill="#8E6BC4"/>
+  <path d="M218 168 Q 284 92 326 148 Q 348 224 224 244 Z" fill="#8E6BC4"/>
+  <path d="M180 250 Q 120 258 96 314 Q 148 344 186 292 Z" fill="#3D8EDB"/>
+  <path d="M220 250 Q 280 258 304 314 Q 252 344 214 292 Z" fill="#3D8EDB"/>
+  <circle cx="122" cy="176" r="18" fill="#F7C331"/>
+  <circle cx="278" cy="176" r="18" fill="#F7C331"/>
+  <circle cx="140" cy="300" r="14" fill="#F2739F"/>
+  <circle cx="260" cy="300" r="14" fill="#F2739F"/>
+  
+    <circle cx="200" cy="128" r="0" fill="#2E2A3B"/>
+    <circle cx="200" cy="128" r="0" fill="#2E2A3B"/>
+    <circle cx="200" cy="128" r="0" fill="#FFFFFF"/>
+    <circle cx="200" cy="128" r="0" fill="#FFFFFF"/></g>
+    <text x="500" y="912" font-family="Inter-Black" font-size="30" fill="#FFFFFF" fill-opacity="0.9" text-anchor="middle" letter-spacing="7">LITTLE WORLD CARDS</text>
+  </svg>
