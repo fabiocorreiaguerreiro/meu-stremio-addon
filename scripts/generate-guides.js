@@ -133,12 +133,12 @@ function renderGuide(lang, data) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
     <rect width="${W}" height="${H}" fill="#FFFDF7"/>
     <rect x="0" y="0" width="${W}" height="26" fill="#F79B3A"/>
-    <text x="${M}" y="132" font-family="${SYMBOL_FAMILY}" font-size="30" fill="#A79FC0">LITTLE WORLD CARDS</text>
+    <text x="${M}" y="132" font-family="${SYMBOL_FAMILY}" font-size="30" fill="#A79FC0">CARTÕES PARA APRENDER</text>
     <text x="${M}" y="252" font-family="${SYMBOL_FAMILY}" font-size="100" fill="#2E2A3B">${escapeXml(data.title)}</text>
     <text x="${M}" y="326" font-family="Inter-Regular" font-size="32" fill="#8A8195">${escapeXml(data.subtitle)}</text>
     ${line(M, W - M, 366, '#EADFF4')}
     ${parts.join('')}
-    <text x="${M}" y="${H - 70}" font-family="Inter-Regular" font-size="26" fill="#B9B2C9">Animals · Colors · Numbers — 5 languages: English · Português · Español · Français · Deutsch</text>
+    <text x="${M}" y="${H - 70}" font-family="Inter-Regular" font-size="26" fill="#B9B2C9">Animais · Cores · Números — 5 línguas: Português · English · Español · Français · Deutsch</text>
   </svg>`;
 }
 

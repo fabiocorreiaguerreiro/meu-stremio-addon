@@ -80,7 +80,8 @@ for (const deck of Object.keys(DECKS)) {
   const symbol = deck === 'animals' ? ILLUSTRATIONS.animals.butterfly()
     : deck === 'colors' ? ILLUSTRATIONS.colorBlob(COLORS.find((c) => c.id === 'blue'))
       : ILLUSTRATIONS.starBadge(DECKS.numbers.accent);
-  BACKS[deck] = backCard({ deck, symbol });
+  const symbolScale = deck === 'colors' ? 1.22 : deck === 'numbers' ? 1.02 : 0.9;
+  BACKS[deck] = backCard({ deck, symbol, symbolScale });
 }
 
 // --- individual files -------------------------------------------------------
@@ -147,9 +148,9 @@ function sheetFor(deck) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${A4.w}" height="${A4.h}">
     <rect width="${A4.w}" height="${A4.h}" fill="#FFFFFF"/>
-    <text x="${MARGIN}" y="104" font-family="${SYMBOL_FAMILY}" font-size="48" fill="#2E2A3B">Little World Cards</text>
+    <text x="${MARGIN}" y="104" font-family="${SYMBOL_FAMILY}" font-size="52" fill="#2E2A3B">${escapeXml(DECKS[deck].label)}</text>
     <text x="${MARGIN}" y="154" font-family="Inter-Regular" font-size="28" fill="#6B7280">${escapeXml(
-      `${DECKS[deck].label} · português + 4 línguas · ${items.length} cartões · ${CARD_MM} × ${CARD_MM} mm`,
+      `português + 4 línguas · ${items.length} cartões · ${CARD_MM} × ${CARD_MM} mm`,
     )}</text>
     <text x="${A4.w - MARGIN}" y="104" font-family="${SYMBOL_FAMILY}" font-size="28" fill="#B9B2C9" text-anchor="end">pré-visualização</text>
     <text x="${A4.w - MARGIN}" y="150" font-family="Inter-Regular" font-size="24" fill="#B9B2C9" text-anchor="end">para imprimir use o PDF</text>
@@ -174,8 +175,11 @@ for (const deck of Object.keys(DECKS)) {
 
 // --- print PDF --------------------------------------------------------------
 // Cards are printed at TRUE SIZE (100%): each cell is exactly 71 mm
-// (65 mm card + 3 mm bleed on each side). That allows 2 columns x 4 rows
-// per A4 page; 3 columns would need 221 mm and would run off a 210 mm page.
+// (65 mm card + 3 mm bleed each side). 2 columns x 3 rows fit an A4 page.
+//
+// Every front page is followed by its own back page with exactly the same
+// number of backs in mirrored positions, so the sheet can be printed
+// duplex (flip on the long edge) and every card gets its back.
 function makePdf(file, deckOrder) {
   const doc = new PDFDocument({ size: 'A4', margin: 0, autoFirstPage: false });
   doc.pipe(fs.createWriteStream(file));
@@ -192,53 +196,57 @@ function makePdf(file, deckOrder) {
   const TOP = mm(20);
   const BLEED = mm(BLEED_MM);
 
+  const cellPos = (col, row) => ({
+    x: MARGIN_X + col * (CELL + GAP_X),
+    y: TOP + row * (CELL + GAP_Y),
+  });
+
+  const trimAndMarks = (x, y) => {
+    doc.rect(x + BLEED, y + BLEED, mm(CARD_MM), mm(CARD_MM))
+      .dash(2, { space: 2 }).lineWidth(0.4).strokeColor('#9AA3B2').stroke().undash();
+    const m = mm(2.6);
+    doc.lineWidth(0.35).strokeColor('#7A8090');
+    [[x, y], [x + CELL, y], [x, y + CELL], [x + CELL, y + CELL]].forEach(([cx, cy]) => {
+      const sx = cx === x ? 1 : -1;
+      const sy = cy === y ? 1 : -1;
+      doc.moveTo(cx - sx * mm(0.8), cy).lineTo(cx + sx * m, cy).stroke();
+      doc.moveTo(cx, cy - sy * mm(0.8)).lineTo(cx, cy + sy * m).stroke();
+    });
+  };
+
   for (const deck of deckOrder) {
     const items = cards.filter((c) => c.deck === deck);
-    for (let p = 0; p * PER_PAGE < items.length; p++) {
+    const pages = Math.ceil(items.length / PER_PAGE);
+    const backPng = path.join(PNG, `back-${deck}.png`);
+
+    for (let p = 0; p < pages; p++) {
+      const slice = items.slice(p * PER_PAGE, (p + 1) * PER_PAGE);
+
+      // front
       doc.addPage({ size: 'A4', margin: 0 });
-      doc.fontSize(6.5).fillColor('#666')
-        .text(
-          `Little World Cards — ${DECKS[deck].label} — português + inglês, espanhol, francês, alemão — imprimir a 100% (tamanho real) — cortar na linha tracejada`,
-          mm(8), mm(3), { width: PAGE_W - mm(16), align: 'center' },
-        );
-
-      items.slice(p * PER_PAGE, (p + 1) * PER_PAGE).forEach((card, i) => {
-        const col = i % COLS;
-        const row = Math.floor(i / COLS);
-        const x = MARGIN_X + col * (CELL + GAP_X);
-        const y = TOP + row * (CELL + GAP_Y);
-        doc.image(path.join(PNG, card.id + '.png'), x, y, { width: CELL, height: CELL });
-        // dashed trim line, exactly on the 65 mm card edge
-        doc.rect(x + BLEED, y + BLEED, mm(CARD_MM), mm(CARD_MM))
-          .dash(2, { space: 2 }).lineWidth(0.4).strokeColor('#9AA3B2').stroke().undash();
-        // corner crop marks just outside the bleed
-        const m = mm(2.6);
-        doc.lineWidth(0.35).strokeColor('#7A8090');
-        [[x, y], [x + CELL, y], [x, y + CELL], [x + CELL, y + CELL]].forEach(([cx, cy]) => {
-          const sx = cx === x ? 1 : -1;
-          const sy = cy === y ? 1 : -1;
-          doc.moveTo(cx - sx * mm(0.8), cy).lineTo(cx + sx * m, cy).stroke();
-          doc.moveTo(cx, cy - sy * mm(0.8)).lineTo(cx, cy + sy * m).stroke();
-        });
-      });
-      const used = Math.min(PER_PAGE, items.length - p * PER_PAGE);
-      doc.fontSize(6).fillColor('#9AA0AE').text(
-        `${deck} · ${p + 1} / ${Math.ceil(items.length / PER_PAGE)} · ${used} cartões · ${CARD_MM} × ${CARD_MM} mm`,
-        mm(8), PAGE_H - mm(7), { width: PAGE_W - mm(16), align: 'center' },
+      doc.fontSize(6.5).fillColor('#666').text(
+        `${DECKS[deck].label} — frente ${p + 1}/${pages} — imprimir a 100% (tamanho real) — cortar na linha tracejada`,
+        mm(8), mm(3), { width: PAGE_W - mm(16), align: 'center' },
       );
-    }
+      slice.forEach((card, i) => {
+        const { x, y } = cellPos(i % COLS, Math.floor(i / COLS));
+        doc.image(path.join(PNG, card.id + '.png'), x, y, { width: CELL, height: CELL });
+        trimAndMarks(x, y);
+      });
 
-    // Card back, one per deck, centred at true size.
-    doc.addPage({ size: 'A4', margin: 0 });
-    doc.fontSize(6.5).fillColor('#666').text(
-      `Little World Cards — ${DECKS[deck].label} — verso · imprimir no reverso · 100%`,
-      mm(8), mm(3), { width: PAGE_W - mm(16), align: 'center' },
-    );
-    const bx = (PAGE_W - CELL) / 2;
-    const by = (PAGE_H - CELL) / 2;
-    doc.image(path.join(PNG, `back-${deck}.png`), bx, by, { width: CELL, height: CELL });
-    doc.rect(bx + BLEED, by + BLEED, mm(CARD_MM), mm(CARD_MM))
-      .dash(2, { space: 2 }).lineWidth(0.4).strokeColor('#9AA3B2').stroke().undash();
+      // back, mirrored horizontally for duplex (flip on the long edge)
+      doc.addPage({ size: 'A4', margin: 0 });
+      doc.fontSize(6.5).fillColor('#666').text(
+        `${DECKS[deck].label} — verso ${p + 1}/${pages} — imprimir no reverso (virar pela borda longa) — ${slice.length} cartões`,
+        mm(8), mm(3), { width: PAGE_W - mm(16), align: 'center' },
+      );
+      slice.forEach((card, i) => {
+        const mirroredCol = COLS - 1 - (i % COLS);
+        const { x, y } = cellPos(mirroredCol, Math.floor(i / COLS));
+        doc.image(backPng, x, y, { width: CELL, height: CELL });
+        trimAndMarks(x, y);
+      });
+    }
   }
   doc.end();
   return file;

@@ -26,7 +26,7 @@ da linha de corte, por isso um corte ligeiramente torto não estraga o cartão.
 
 | Ficheiro | O que é |
 |---|---|
-| `cartoes-para-imprimir.pdf` | **Ficheiro principal de impressão.** A4, 6 cartões por página em tamanho real, marcas de corte e o verso de cada baralho. |
+| `cartoes-para-imprimir.pdf` | **Ficheiro principal de impressão.** 16 páginas A4: 6 cartões por página em tamanho real, cada frente seguida do seu verso (mesma quantidade de cartões, espelhado para imprimir frente-e-verso). |
 | `out/pdf/how-to-play-5-languages.pdf` | Jogos e instruções de impressão, uma página por língua (português primeiro). |
 | `out/folha-animals-A4.png` | Pré-visualização do baralho dos animais numa folha A4 (não usar para imprimir). |
 | `out/folha-colors-A4.png` | Baralho das cores numa folha A4. |
@@ -39,7 +39,7 @@ da linha de corte, por isso um corte ligeiramente torto não estraga o cartão.
 
 1. Imprimir a **100% / tamanho real** — nunca "ajustar à página". O PDF tem 2 colunas × 3 filas porque 3 colunas não caberiam nos 210 mm do A4 em tamanho real.
 2. Papel de 200–250 g/m², se a impressora permitir.
-3. Cortar na **linha tracejada**.
+3. Para imprimir o verso: ativar **frente e verso** e escolher "virar pela borda longa". Cada página de frente tem logo a seguir a sua página de verso já alinhada.
 4. Deixar 2 mm de margem e arredondar os cantos (furador de cantos) **antes** de plastificar.
 5. Plastificar a 80–125 mícron. Limpa-se com um pano húmido e dura anos.
 
