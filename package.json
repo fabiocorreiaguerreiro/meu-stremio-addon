@@ -1,0 +1,17 @@
+{
+  "name": "little-world-cards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Printable, laminate-ready multilingual learning cards for children (animals, colors, numbers) in 5 languages.",
+  "scripts": {
+    "build": "node scripts/generate.js && node scripts/generate-guides.js",
+    "cards": "node scripts/generate.js",
+    "guides": "node scripts/generate-guides.js",
+    "preview": "node scripts/preview.js",
+    "sheet": "node scripts/contact-sheet.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "pdfkit": "^0.21.0"
+  }
+}
