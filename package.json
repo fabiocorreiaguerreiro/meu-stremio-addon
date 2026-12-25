@@ -4,7 +4,8 @@
   "private": true,
   "description": "Printable, laminate-ready multilingual learning cards for children (animals, colors, numbers) in 5 languages.",
   "scripts": {
-    "build": "node scripts/generate.js && node scripts/generate-guides.js",
+    "build": "node scripts/generate.js && node scripts/generate-guides.js && node scripts/generate-tic-tac-toe.js",
+    "galo": "node scripts/generate-tic-tac-toe.js",
     "cards": "node scripts/generate.js",
     "guides": "node scripts/generate-guides.js",
     "preview": "node scripts/preview.js",
