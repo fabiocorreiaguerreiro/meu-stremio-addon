@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node scripts/generate.js && node scripts/generate-guides.js && node scripts/generate-tic-tac-toe.js",
     "galo": "node scripts/generate-tic-tac-toe.js",
+    "animais": "node scripts/generate-animal-cards.js",
     "cards": "node scripts/generate.js",
     "guides": "node scripts/generate-guides.js",
     "preview": "node scripts/preview.js",
@@ -13,6 +14,7 @@
   },
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2",
+    "jpeg-js": "^0.4.4",
     "pdfkit": "^0.21.0"
   }
 }
