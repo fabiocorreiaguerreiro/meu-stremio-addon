@@ -244,7 +244,8 @@ fs.mkdirSync(PDF_DIR, { recursive: true });
 const doc = new PDFDocument({ size: 'A4', margin: 0, autoFirstPage: false, bufferPages: true });
 const pdfPath = path.join(PDF_DIR, 'jogo-do-galo-A4.pdf');
 const rootPdfPath = path.join(ROOT, 'jogo-do-galo-A4.pdf');
-doc.pipe(fs.createWriteStream(pdfPath));
+const stream = fs.createWriteStream(pdfPath);
+doc.pipe(stream);
 
 doc.addPage({ size: 'A4', margin: 0 });
 pagePlay(doc);
@@ -253,6 +254,7 @@ pageSheets(doc);
 doc.end();
 
 // Also keep a copy at the repo root, next to the other print-ready PDFs.
-fs.copyFileSync(pdfPath, rootPdfPath);
-
-console.log('jogo do galo:', pdfPath);
+stream.on('finish', () => {
+  fs.copyFileSync(pdfPath, rootPdfPath);
+  console.log('jogo do galo:', pdfPath);
+});
