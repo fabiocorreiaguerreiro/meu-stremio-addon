@@ -16,14 +16,14 @@ const FONT = path.join(ROOT, 'fonts', 'Fredoka-Bold.ttf');
 // A largura resulta da proporção da área da foto.
 const ANIMALS = [
   { pt: 'Leão', file: 'leao.jpg', color: '#B8650B', crop: { x: 270, y: 0, h: 960 } },
-  { pt: 'Elefante', file: 'elefante.jpg', color: '#3F7D3A', crop: { x: 248, y: 0, h: 853 } },
-  { pt: 'Girafa', file: 'girafa.jpg', color: '#1F6FB5', crop: { x: 0, y: 150, h: 1549 } },
-  { pt: 'Zebra', file: 'zebra.jpg', color: '#7A4FA8', crop: { x: 120, y: 0, h: 1168 } },
-  { pt: 'Tigre', file: 'tigre.jpg', color: '#C2410C', crop: { x: 130, y: 0, h: 860 } },
-  { pt: 'Macaco', file: 'macacoB.jpg', color: '#0F766E', crop: { x: 330, y: 50, h: 780 } },
-  { pt: 'Cavalo', file: 'cavalo.jpg', color: '#34589C', crop: { x: 370, y: 0, h: 902 } },
-  { pt: 'Gato', file: 'gato.jpg', color: '#B83268', crop: { x: 0, y: 0, h: 1538 } },
-  { pt: 'Coelho', file: 'coelho.jpg', color: '#4D7C0F', crop: { x: 0, y: 120, h: 1330 } },
+  { pt: 'Elefante', file: 'elefante.jpg', color: '#3F7D3A', crop: { x: 286, y: 0, h: 853 } },
+  { pt: 'Girafa', file: 'girafa.jpg', color: '#1F6FB5', crop: { x: 75, y: 150, h: 1549 } },
+  { pt: 'Zebra', file: 'zebra.jpg', color: '#7A4FA8', crop: { x: 405, y: 190, h: 900 } },
+  { pt: 'Tigre', file: 'tigre.jpg', color: '#C2410C', crop: { x: 140, y: 0, h: 860 } },
+  { pt: 'Macaco', file: 'macacoB.jpg', color: '#0F766E', crop: { x: 380, y: 50, h: 780 } },
+  { pt: 'Cavalo', file: 'cavalo.jpg', color: '#34589C', crop: { x: 385, y: 0, h: 902 } },
+  { pt: 'Gato', file: 'gato.jpg', color: '#B83268', crop: { x: 90, y: 0, h: 1538 } },
+  { pt: 'Coelho', file: 'coelho.jpg', color: '#4D7C0F', crop: { x: 20, y: 120, h: 1330 } },
 ];
 
 // --- layout (pt) --------------------------------------------------------------
@@ -36,11 +36,11 @@ const ROWS = 3;
 const CARD_W = (A4_W - 2 * M - (COLS - 1) * GAP) / COLS;
 const CARD_H = (A4_H - 2 * M - (ROWS - 1) * GAP) / ROWS;
 const RADIUS = 16;
-const FRAME = 6;
+const FRAME = 4;
 const INNER_W = CARD_W - 2 * FRAME;
 const INNER_H = CARD_H - 2 * FRAME;
-const PHOTO_H = INNER_H * 0.8;
-const FADE_H = PHOTO_H * 0.2;
+const PHOTO_H = INNER_H * 0.9;
+const FADE_H = PHOTO_H * 0.12;
 
 function cropPhoto({ file, crop }) {
   const img = jpeg.decode(fs.readFileSync(path.join(PHOTO_DIR, file)), { maxMemoryUsageInMB: 256 });
@@ -58,7 +58,7 @@ function cropPhoto({ file, crop }) {
 function nameFontSize(doc) {
   doc.fontSize(100);
   const widest = Math.max(...ANIMALS.map((a) => doc.widthOfString(a.pt)));
-  return Math.min(40, (100 * (INNER_W - 14)) / widest);
+  return Math.min(23, (100 * (INNER_W - 14)) / widest);
 }
 
 function drawCard(doc, animal, x, y, size) {
@@ -77,7 +77,7 @@ function drawCard(doc, animal, x, y, size) {
   doc.restore();
 
   doc.fontSize(size).fillColor('#FFFFFF');
-  doc.text(animal.pt, ix, iy + INNER_H - 14, {
+  doc.text(animal.pt, ix, iy + INNER_H - 9, {
     width: INNER_W, align: 'center', baseline: 'alphabetic', lineBreak: false,
   });
 }
