@@ -1,0 +1,461 @@
+[
+ {
+  "pt": "Leão",
+  "file": "leao.jpg",
+  "crop": {
+   "x": 270,
+   "y": 0,
+   "h": 960
+  }
+ },
+ {
+  "pt": "Elefante",
+  "file": "elefante.jpg",
+  "crop": {
+   "x": 286,
+   "y": 0,
+   "h": 853
+  }
+ },
+ {
+  "pt": "Girafa",
+  "file": "girafa.jpg",
+  "crop": {
+   "x": 75,
+   "y": 150,
+   "h": 1549
+  }
+ },
+ {
+  "pt": "Zebra",
+  "file": "zebra.jpg",
+  "crop": {
+   "x": 405,
+   "y": 190,
+   "h": 900
+  }
+ },
+ {
+  "pt": "Tigre",
+  "file": "tigre.jpg",
+  "crop": {
+   "x": 140,
+   "y": 0,
+   "h": 860
+  }
+ },
+ {
+  "pt": "Macaco",
+  "file": "macacoB.jpg",
+  "crop": {
+   "x": 380,
+   "y": 50,
+   "h": 780
+  }
+ },
+ {
+  "pt": "Cavalo",
+  "file": "cavalo.jpg",
+  "crop": {
+   "x": 385,
+   "y": 0,
+   "h": 902
+  }
+ },
+ {
+  "pt": "Gato",
+  "file": "gato.jpg",
+  "crop": {
+   "x": 90,
+   "y": 0,
+   "h": 1538
+  }
+ },
+ {
+  "pt": "Coelho",
+  "file": "coelho.jpg",
+  "crop": {
+   "x": 20,
+   "y": 120,
+   "h": 1330
+  }
+ },
+ {
+  "pt": "Hipopótamo",
+  "file": "hipopotamo.jpg",
+  "focusX": 0.35,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Rinoceronte",
+  "file": "rinoceronte.jpg",
+  "focusX": 0.62,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Leopardo",
+  "file": "leopardo.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Chita",
+  "file": "chita.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Gorila",
+  "file": "gorila.jpg",
+  "focusX": 0.55,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Chimpanzé",
+  "file": "chimpanze.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Camelo",
+  "file": "camelo.jpg",
+  "focusX": 0.55,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Canguru",
+  "file": "canguru.jpg",
+  "focusX": 0.68,
+  "focusY": 0.42
+ },
+ {
+  "pt": "Coala",
+  "file": "coala.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Panda",
+  "file": "panda.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Urso",
+  "file": "urso.jpg",
+  "focusX": 0.68,
+  "focusY": 0.32
+ },
+ {
+  "pt": "Urso-polar",
+  "file": "ursopolar.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Lobo",
+  "file": "lobo.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Raposa",
+  "file": "raposa.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Veado",
+  "file": "veado.jpg",
+  "focusX": 0.45,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Javali",
+  "file": "javali.jpg",
+  "focusX": 0.45,
+  "focusY": 0.55
+ },
+ {
+  "pt": "Esquilo",
+  "file": "esquilo.jpg",
+  "focusX": 0.45,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Guaxinim",
+  "file": "guaxinim.jpg",
+  "focusX": 0.68,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Suricata",
+  "file": "suricata.jpg",
+  "focusX": 0.55,
+  "focusY": 0.4
+ },
+ {
+  "pt": "Avestruz",
+  "file": "avestruz.jpg",
+  "focusX": 0.45,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Cão",
+  "file": "cao.jpg",
+  "focusX": 0.35,
+  "focusY": 0.42
+ },
+ {
+  "pt": "Vaca",
+  "file": "vaca.jpg",
+  "focusX": 0.68,
+  "focusY": 0.42
+ },
+ {
+  "pt": "Porco",
+  "file": "porco.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Ovelha",
+  "file": "ovelha.jpg",
+  "focusX": 0.48,
+  "focusY": 0.4
+ },
+ {
+  "pt": "Cabra",
+  "file": "cabra.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Burro",
+  "file": "burro.jpg",
+  "focusX": 0.38,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Galo",
+  "file": "galo.jpg",
+  "focusX": 0.58,
+  "focusY": 0.4
+ },
+ {
+  "pt": "Pato",
+  "file": "pato.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Ganso",
+  "file": "ganso.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Peru",
+  "file": "peru.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Rato",
+  "file": "rato.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Hamster",
+  "file": "hamster.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Coruja",
+  "file": "coruja.jpg",
+  "focusX": 0.45,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Águia",
+  "file": "aguia.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Papagaio",
+  "file": "papagaio.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Tucano",
+  "file": "tucano.jpg",
+  "focusX": 0.68,
+  "focusY": 0.42
+ },
+ {
+  "pt": "Pavão",
+  "file": "pavao.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Flamingo",
+  "file": "flamingo.jpg",
+  "focusX": 0.35,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Pinguim",
+  "file": "pinguim.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Cisne",
+  "file": "cisne.jpg",
+  "focusX": 0.58,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Pombo",
+  "file": "pombo.jpg",
+  "focusX": 0.4,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Cegonha",
+  "file": "cegonha.jpg",
+  "focusX": 0.45,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Golfinho",
+  "file": "golfinho.jpg",
+  "focusX": 0.55,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Baleia",
+  "file": "baleia.jpg",
+  "focusX": 0.55,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Tubarão",
+  "file": "tubarao.jpg",
+  "focusX": 0.55,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Polvo",
+  "file": "polvo.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Foca",
+  "file": "foca.jpg",
+  "focusX": 0.4,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Caranguejo",
+  "file": "caranguejo.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Estrela-do-mar",
+  "file": "estreladomar.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Cavalo-marinho",
+  "file": "cavalomarinho.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Alforreca",
+  "file": "medusa.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Peixe-palhaço",
+  "file": "peixepalhaco.jpg",
+  "focusX": 0.45,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Tartaruga",
+  "file": "tartaruga.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Crocodilo",
+  "file": "crocodilo.jpg",
+  "focusX": 0.5,
+  "focusY": 0.55
+ },
+ {
+  "pt": "Cobra",
+  "file": "cobra.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Camaleão",
+  "file": "camaleao.jpg",
+  "focusX": 0.55,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Rã",
+  "file": "ra.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Borboleta",
+  "file": "borboleta.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Abelha",
+  "file": "abelha.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Caracol",
+  "file": "caracol.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Joaninha",
+  "file": "joaninha.jpg",
+  "focusX": 0.5,
+  "focusY": 0.5
+ },
+ {
+  "pt": "Lama",
+  "file": "lama.jpg",
+  "focusX": 0.62,
+  "focusY": 0.45
+ },
+ {
+  "pt": "Hiena",
+  "file": "hiena.jpg",
+  "focusX": 0.5,
+  "focusY": 0.45
+ }
+]
