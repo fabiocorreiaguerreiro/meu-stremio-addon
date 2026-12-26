@@ -7,6 +7,7 @@
     "build": "node scripts/generate.js && node scripts/generate-guides.js && node scripts/generate-tic-tac-toe.js",
     "galo": "node scripts/generate-tic-tac-toe.js",
     "animais": "node scripts/generate-animal-cards.js",
+    "animais:verso": "node scripts/generate-animal-backs.js",
     "cards": "node scripts/generate.js",
     "guides": "node scripts/generate-guides.js",
     "preview": "node scripts/preview.js",

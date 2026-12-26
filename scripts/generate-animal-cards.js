@@ -24,15 +24,8 @@ const PALETTE = [
 ];
 
 // --- layout (pt) --------------------------------------------------------------
-const A4_W = 595.28;
-const A4_H = 841.89;
-const M = 30;
-const GAP = 14;
-const COLS = 3;
-const ROWS = 3;
-const PER_SHEET = COLS * ROWS;
-const CARD_W = (A4_W - 2 * M - (COLS - 1) * GAP) / COLS;
-const CARD_H = (A4_H - 2 * M - (ROWS - 1) * GAP) / ROWS;
+const { CARD_W, CARD_H, positions } = require('../lib/animal-layout');
+const PER_SHEET = positions.length;
 const RADIUS = 16;
 const FRAME = 4;
 const INNER_W = CARD_W - 2 * FRAME;
@@ -128,8 +121,7 @@ for (let s = 0; s * PER_SHEET < ANIMALS.length; s++) {
   const sheet = ANIMALS.slice(s * PER_SHEET, (s + 1) * PER_SHEET);
   sheet.forEach((animal, i) => {
     const index = s * PER_SHEET + i;
-    const x = M + (i % COLS) * (CARD_W + GAP);
-    const y = M + Math.floor(i / COLS) * (CARD_H + GAP);
+    const { x, y } = positions[i];
     drawCard(doc, animal, PALETTE[index % PALETTE.length], x, y, size);
   });
 }

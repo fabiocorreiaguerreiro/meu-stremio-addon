@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 336 500" width="336" height="500">
+  <defs>
+    <radialGradient id="sky">
+      <stop stop-color="#136e80"/>
+      <stop offset="1" stop-color="#073955"/>
+    </radialGradient>
+    <linearGradient id="pad" x2="0" y2="1">
+      <stop stop-color="#ffb934"/>
+      <stop offset="1" stop-color="#fa7829"/>
+    </linearGradient>
+    <clipPath id="window"><rect x="8" y="8" width="320" height="484" rx="28"/></clipPath>
+    <path id="spark" d="M0-14 Q2-2 12 0 Q2 2 0 14 Q-2 2-12 0 Q-2-2 0-14"/>
+    <g id="blade">
+      <path d="M0 0Q-49-47 0-119Q48-56 0 0"/>
+      <path d="M0 0Q-49-47 0-119Q-6-55 0 0" fill="#022c4a" opacity=".22"/>
+      <path d="M0-1Q-4-49-1-99M-2-28L-16-52M-2-45L15-71M-2-60L-12-78" fill="none" stroke="#fff8bc" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <g id="sprig">
+      <path d="M0 0Q7-67 73-115" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M6-25Q-15-39-8-68Q13-49 6-25M8-29Q24-57 49-47Q33-30 8-29
+        M17-55Q0-79 16-97Q28-75 17-55M18-54Q42-82 65-68Q46-55 18-54
+        M36-80Q27-104 43-119Q49-98 36-80M35-78Q58-102 82-91Q59-79 35-78
+        M56-102Q62-129 94-133Q84-112 56-102"/>
+    </g>
+    <g id="flower">
+      <path d="M0-3C-32-36 30-37 4-3C33-32 45 21 6 3C40 22-4 47 1 7C-9 46-46 8-6 2C-45 6-24-36 0-3" fill="#ff7555"/>
+      <circle r="8.5" fill="#ffad37"/><circle r="5.4" fill="#ffe877"/>
+    </g>
+    <g id="garden">
+      <use xlink:href="#blade" transform="translate(96 -27) rotate(151) scale(1.3)" fill="#13697b"/>
+      <use xlink:href="#blade" transform="translate(245 -5) rotate(205) scale(.95)" fill="#188e91"/>
+      <use xlink:href="#blade" transform="translate(356 45) rotate(-133) scale(1.4)" fill="#146780"/>
+      <use xlink:href="#blade" transform="translate(-20 115) rotate(152) scale(1.2)" fill="#126a7c"/>
+      <use xlink:href="#sprig" transform="translate(287 -14) rotate(180) scale(.82)" color="#9ed955" fill="#9ed955"/>
+      <use xlink:href="#sprig" transform="translate(8 -6) scale(1.03 -1.03) rotate(17)" color="#3bc7a4" fill="#3bc7a4"/>
+      <use xlink:href="#blade" transform="translate(-21 30) rotate(130) scale(1.28)" fill="#13ae88"/>
+      <use xlink:href="#blade" transform="translate(25 -22) rotate(112) scale(1.1)" fill="#92d854"/>
+      <use xlink:href="#blade" transform="translate(347 -5) rotate(-139) scale(1.42)" fill="#10b79c"/>
+      <use xlink:href="#blade" transform="translate(366 77) rotate(-141) scale(1.04)" fill="#3ed3ad"/>
+      <use xlink:href="#blade" transform="translate(-26 70) rotate(145) scale(.88)" fill="#b6df50"/>
+      <use xlink:href="#sprig" transform="translate(-16 142) scale(.59 -.59) rotate(-7)" color="#22b391" fill="#22b391"/>
+      <use xlink:href="#sprig" transform="translate(347 160) scale(-.72 -.72) rotate(-11)" color="#1b9d97" fill="#1b9d97"/>
+      <use xlink:href="#flower" transform="translate(60 105) rotate(15) scale(.83)"/>
+      <use xlink:href="#flower" transform="translate(288 78) rotate(-15) scale(.65)"/>
+      <g fill="#ffcd4b">
+        <use xlink:href="#spark" transform="translate(169 77) scale(1.22)"/>
+        <use xlink:href="#spark" transform="translate(32 237) scale(.84)"/>
+        <circle cx="115" cy="112" r="4"/><circle cx="178" cy="107" r="3.5"/>
+        <circle cx="281" cy="149" r="5"/><circle cx="290" cy="137" r="3"/>
+      </g>
+      <g fill="#fffae1">
+        <use xlink:href="#spark" transform="translate(212 111) scale(.72)"/>
+        <use xlink:href="#spark" transform="translate(80 149) scale(.8)"/>
+        <circle cx="182" cy="41" r="3"/><circle cx="149" cy="120" r="2.7"/>
+        <circle cx="51" cy="190" r="3.5"/><circle cx="299" cy="214" r="3"/>
+      </g>
+    </g>
+    <g id="paw">
+      <ellipse cx="-56" cy="-12" rx="15.5" ry="21.5" transform="rotate(-29 -56 -12)"/>
+      <ellipse cx="-21" cy="-40" rx="17" ry="23" transform="rotate(-12 -21 -40)"/>
+      <ellipse cx="21" cy="-40" rx="17" ry="23" transform="rotate(12 21 -40)"/>
+      <ellipse cx="56" cy="-12" rx="15.5" ry="21.5" transform="rotate(29 56 -12)"/>
+      <path d="M0-7C20-7 23 6 41 24C63 46 46 69 25 62C5 55-5 55-25 62C-46 69-63 46-41 24C-23 6-20-7 0-7"/>
+    </g>
+  </defs>
+  <rect width="336" height="500" rx="32" fill="#075667"/>
+  <g clip-path="url(#window)">
+    <rect width="336" height="500" fill="url(#sky)"/>
+    <use xlink:href="#garden"/>
+    <use xlink:href="#garden" transform="rotate(180 168 250)"/>
+    <g transform="translate(168 250)">
+      <circle r="112" fill="#07475c" stroke="#ffcf59" stroke-width="4"/>
+      <circle r="103" fill="#fff9dd"/>
+      <circle r="93" stroke="#e9ad4a" stroke-width="2.6" stroke-dasharray="5.74 5.72" stroke-linecap="round" fill="none"/>
+      <use xlink:href="#paw" y="5" fill="#dc5626"/>
+      <use xlink:href="#paw" fill="url(#pad)"/>
+      <path d="M-65-18Q-66-25-60-26M-31-44Q-31-53-24-55M13-46Q16-54 22-55M52-20Q55-26 61-26M-40 37Q-38 31-31 25" stroke="#ffe590" fill="none" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
