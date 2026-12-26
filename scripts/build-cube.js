@@ -42,7 +42,13 @@ const FACES = [
   { id: 'F5', col: 1, row: 2, message: true }, // base: mensagem romântica
 ];
 
-// Sides connected (folds). The other sides get a glue tab.
+// Sides connected to a neighbour (folds) — the cube has 12 edges: 5 are folds
+// here, the other 7 are free edges and each gets exactly ONE glue tab:
+//   F1 top    <-> F2 left      F2 right  <-> F3 top
+//   F1 bottom <-> F5 left      F3 bottom <-> F5 right
+//   F1 left   <-> F4 right     F4 top    <-> F2 top
+//   F4 bottom <-> F5 bottom
+// No two tabs share an edge (no double tabs) and no two tabs collide in the flat net.
 const SIDES = {
   F0: { left: 'F1', right: 'F3', top: 'F2', bottom: 'F5' },
   F1: { left: null, right: 'F0', top: null, bottom: null },
@@ -51,6 +57,74 @@ const SIDES = {
   F4: { left: 'F3', right: null, top: null, bottom: null },
   F5: { left: null, right: null, top: 'F0', bottom: null },
 };
+// The 7 free edges (pairs of coincident sides once folded). Each edge gets ONE
+// tab, on the side named in `tab` (no double tabs, no tab clashes in the flat net).
+const FREE_EDGES = [
+  { a: ['F1', 'top'], b: ['F2', 'left'], tab: ['F1', 'top'] },
+  { a: ['F2', 'right'], b: ['F3', 'top'], tab: ['F2', 'right'] },
+  { a: ['F1', 'bottom'], b: ['F5', 'left'], tab: ['F1', 'bottom'] },
+  { a: ['F3', 'bottom'], b: ['F5', 'right'], tab: ['F3', 'bottom'] },
+  { a: ['F1', 'left'], b: ['F4', 'right'], tab: ['F4', 'right'] },
+  { a: ['F4', 'top'], b: ['F2', 'top'], tab: ['F4', 'top'] },
+  { a: ['F5', 'bottom'], b: ['F4', 'bottom'], tab: ['F5', 'bottom'] },
+];
+const TABS = {};
+for (const e of FREE_EDGES) {
+  const [fid, side] = e.tab;
+  (TABS[fid] = TABS[fid] || []).push(side);
+}
+
+// Sanity: every non-fold side is covered by exactly one free edge and exactly
+// one tab sits on each edge; tabs never overlap in the flat net.
+function validateTabs() {
+  const sideKey = (fid, side) => `${fid}.${side}`;
+  const covered = new Set();
+  const tabSides = new Set();
+  for (const e of FREE_EDGES) {
+    for (const [fid, side] of [e.a, e.b]) {
+      if (SIDES[fid][side] !== null) throw new Error(`edge side ${sideKey(fid, side)} is a fold, not free`);
+      const k = sideKey(fid, side);
+      if (covered.has(k)) throw new Error(`free side ${k} covered twice`);
+      covered.add(k);
+    }
+    const tk = sideKey(e.tab[0], e.tab[1]);
+    if (tabSides.has(tk)) throw new Error(`two tabs on ${tk}`);
+    const onEdge = (e.tab[0] === e.a[0] && e.tab[1] === e.a[1]) || (e.tab[0] === e.b[0] && e.tab[1] === e.b[1]);
+    if (!onEdge) throw new Error(`tab ${tk} does not belong to its edge`);
+    tabSides.add(tk);
+  }
+  for (const f of FACES) {
+    for (const [side, nb] of Object.entries(SIDES[f.id])) {
+      if (nb === null && !covered.has(sideKey(f.id, side))) throw new Error(`free side ${sideKey(f.id, side)} has no edge`);
+    }
+  }
+  // Flat-net overlap check between tab bounding boxes and faces/tabs.
+  const boxes = [];
+  for (const f of FACES) {
+    const r = rectOf(f);
+    boxes.push({ name: f.id, x0: r.x, y0: r.y, x1: r.x + r.w, y1: r.y + r.h });
+    for (const side of TABS[f.id] || []) {
+      const pts = tabPoints(r, side);
+      const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+      const box = { name: `${f.id}.${side}`, x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) };
+      boxes.push(box);
+    }
+  }
+  const hit = (a, b) => a.x0 < b.x1 - 0.01 && b.x0 < a.x1 - 0.01 && a.y0 < b.y1 - 0.01 && b.y0 < a.y1 - 0.01;
+  for (let i = 0; i < boxes.length; i++) {
+    for (let j = i + 1; j < boxes.length; j++) {
+      const a = boxes[i], b = boxes[j];
+      // face/face sharing an edge are fine; only test tabs against everything else
+      if (!a.name.includes('.') && !b.name.includes('.')) continue;
+      if (hit(a, b)) throw new Error(`flat-net overlap: ${a.name} x ${b.name}`);
+    }
+    if (boxes[i].x0 < 0 || boxes[i].y0 < 0 || boxes[i].x1 > PAGE_W || boxes[i].y1 > PAGE_H) {
+      throw new Error(`${boxes[i].name} leaves the A4 page`);
+    }
+  }
+  if (FREE_EDGES.length !== 7) throw new Error('a cube has 7 free edges besides 5 folds');
+  return true;
+}
 
 // Message on the 6th face (base of the cube).
 const MESSAGE = ['Se esta vida', 'fosse um cubo,', 'todas as faces', 'seriam tu.'];
@@ -78,21 +152,32 @@ if (photos.length !== 5) {
 }
 const outPdf = process.argv[7] || path.join(ARTIFACTS, 'cubo-das-nossas-fotos.pdf');
 
-// Tab polygon (mm), clockwise.
+// Tab polygon (mm): [baseStart, outer1, outer2, baseEnd].
+// The base (pts[0]->pts[3]) is a fold along the face edge; the other three
+// sides (pts[0]->pts[1]->pts[2]->pts[3]) are cut. Full width at the fold,
+// tapered at the free edge so the glued tab tucks inside the neighbouring face.
 function tabPoints(r, side) {
   if (side === 'left') {
-    return [[r.x, r.y + SLOPE], [r.x - TAB, r.y], [r.x - TAB, r.y + r.h], [r.x, r.y + r.h - SLOPE]];
+    return [[r.x, r.y], [r.x - TAB, r.y + SLOPE], [r.x - TAB, r.y + r.h - SLOPE], [r.x, r.y + r.h]];
   }
   if (side === 'right') {
     const tx = r.x + r.w + TAB;
-    return [[r.x + r.w, r.y + SLOPE], [tx, r.y], [tx, r.y + r.h], [r.x + r.w, r.y + r.h - SLOPE]];
+    return [[r.x + r.w, r.y], [tx, r.y + SLOPE], [tx, r.y + r.h - SLOPE], [r.x + r.w, r.y + r.h]];
   }
   if (side === 'top') {
     const ty = r.y - TAB;
-    return [[r.x + SLOPE, r.y], [r.x, ty], [r.x + r.w, ty], [r.x + r.w - SLOPE, r.y]];
+    return [[r.x, r.y], [r.x + SLOPE, ty], [r.x + r.w - SLOPE, ty], [r.x + r.w, r.y]];
   }
   const ty = r.y + r.h + TAB;
-  return [[r.x + SLOPE, r.y + r.h], [r.x, ty], [r.x + r.w, ty], [r.x + r.w - SLOPE, r.y + r.h]];
+  return [[r.x, r.y + r.h], [r.x + SLOPE, ty], [r.x + r.w - SLOPE, ty], [r.x + r.w, r.y + r.h]];
+}
+
+// Endpoints (mm) of a face side.
+function sidePoints(r, side) {
+  if (side === 'left') return [[r.x, r.y], [r.x, r.y + r.h]];
+  if (side === 'right') return [[r.x + r.w, r.y], [r.x + r.w, r.y + r.h]];
+  if (side === 'top') return [[r.x, r.y], [r.x + r.w, r.y]];
+  return [[r.x, r.y + r.h], [r.x + r.w, r.y + r.h]];
 }
 
 // Heart centered at (cx, cy) mm; half-width ~13.5 mm.
@@ -106,10 +191,10 @@ function heartPath(doc, cx, cy) {
 const FOOTER_Y = NET_Y + NET_H + TAB + 9; // 179 mm
 const STEPS = [
   `1. Imprimir a 100% (tamanho real). Cubo montado: ${FACE} × ${FACE} × ${FACE} mm.`,
-  '2. Cortar toda a linha tracejada (perímetro, abas e entre faces).',
-  '3. Dobrar para dentro (em vale) nas linhas cinzentas.',
-  '4. Colar as abas por dentro; a face da mensagem fecha o cubo em baixo.',
-  `As 6 faces são todas iguais: quadrados de ${FACE} mm de lado.`,
+  '2. Cortar a linha tracejada (contorno e abas). As linhas cinzentas não se cortam: dobram-se.',
+  '3. Dobrar nas linhas cinzentas, todas no mesmo sentido (fotos por fora).',
+  '4. Dobrar cada aba para dentro e colar por dentro da face vizinha.',
+  '7 abas, uma por aresta livre (sem abas duplas). A face da mensagem fecha em baixo.',
 ];
 
 // ===========================================================================
@@ -167,46 +252,58 @@ function buildPdf(file) {
     }
   }
 
-  // Glue tabs
+  // Glue tabs (one per free edge), filled only; their outlines are drawn below.
   for (const f of FACES) {
     const r = rectOf(f);
-    for (const [side, nb] of Object.entries(SIDES[f.id])) {
-      if (nb) continue;
+    for (const side of TABS[f.id] || []) {
       const pts = tabPoints(r, side);
       doc.save();
-      doc.lineWidth(0.5).strokeColor('#8A90A0');
       doc.moveTo(pt(pts[0][0]), pt(pts[0][1]));
       for (let i = 1; i < pts.length; i++) doc.lineTo(pt(pts[i][0]), pt(pts[i][1]));
-      doc.closePath().fillAndStroke('#F4F2F8', '#8A90A0');
+      doc.closePath().fill('#F4F2F8');
       doc.restore();
     }
   }
 
-  // Cut lines: dashed around every face (drawn on top of the tabs)
-  for (const f of FACES) {
-    const r = rectOf(f);
-    doc.save();
-    doc.lineWidth(0.5).strokeColor('#8A90A0').dash(2.2, { space: 1.6 });
-    doc.rect(pt(r.x), pt(r.y), pt(r.w), pt(r.h)).stroke();
-    doc.restore();
-  }
-
-  // Fold lines: solid light grey across every shared (non-cut) edge
+  // Fold lines: solid grey on shared face-face edges (once each) and on tab bases.
+  doc.save();
+  doc.lineWidth(0.5).strokeColor('#A2A8B5');
   for (const f of FACES) {
     const r = rectOf(f);
     for (const [side, nb] of Object.entries(SIDES[f.id])) {
-      if (!nb || side === 'left' || side === 'top') continue;
-      doc.save();
-      doc.lineWidth(0.45).strokeColor('#A2A8B5');
-      const i = 1.2; // inset so the fold line stays visible beside the dashed cut
-      if (side === 'right') {
-        doc.moveTo(pt(r.x + r.w - i), pt(r.y + i)).lineTo(pt(r.x + r.w - i), pt(r.y + r.h - i)).stroke();
-      } else {
-        doc.moveTo(pt(r.x + i), pt(r.y + r.h - i)).lineTo(pt(r.x + r.w - i), pt(r.y + r.h - i)).stroke();
-      }
-      doc.restore();
+      if (!nb || f.id > nb) continue; // draw each shared edge once
+      const [[x1, y1], [x2, y2]] = sidePoints(r, side);
+      doc.moveTo(pt(x1), pt(y1)).lineTo(pt(x2), pt(y2)).stroke();
+    }
+    for (const side of TABS[f.id] || []) {
+      const pts = tabPoints(r, side);
+      doc.moveTo(pt(pts[0][0]), pt(pts[0][1])).lineTo(pt(pts[3][0]), pt(pts[3][1])).stroke();
     }
   }
+  doc.restore();
+
+  // Cut lines: dashed ONLY on the outer silhouette — free face sides without a
+  // tab, plus the three outer sides of every tab. Never on folds.
+  doc.save();
+  doc.lineWidth(0.5).strokeColor('#8A90A0').dash(2.2, { space: 1.6 });
+  for (const f of FACES) {
+    const r = rectOf(f);
+    for (const [side, nb] of Object.entries(SIDES[f.id])) {
+      const hasTab = (TABS[f.id] || []).includes(side);
+      if (nb !== null || hasTab) continue;
+      const [[x1, y1], [x2, y2]] = sidePoints(r, side);
+      doc.moveTo(pt(x1), pt(y1)).lineTo(pt(x2), pt(y2)).stroke();
+    }
+    for (const side of TABS[f.id] || []) {
+      const pts = tabPoints(r, side);
+      doc.moveTo(pt(pts[0][0]), pt(pts[0][1]))
+        .lineTo(pt(pts[1][0]), pt(pts[1][1]))
+        .lineTo(pt(pts[2][0]), pt(pts[2][1]))
+        .lineTo(pt(pts[3][0]), pt(pts[3][1]))
+        .stroke();
+    }
+  }
+  doc.restore();
 
   // Header
   doc.save();
@@ -298,27 +395,41 @@ function buildPreview() {
       p.push(`<image x="${q(r.x)}" y="${q(r.y)}" width="${q(r.w)}" height="${q(r.h)}" preserveAspectRatio="xMidYMid slice" xlink:href="data:image/jpeg;base64,${b64}"/>`);
     }
   }
+  // Tabs fill
   for (const f of FACES) {
     const r = rectOf(f);
-    for (const [side, nb] of Object.entries(SIDES[f.id])) {
-      if (nb) continue;
-      p.push(`<polygon points="${poly(tabPoints(r, side))}" fill="#F4F2F8" stroke="#8A90A0" stroke-width="${q(0.5)}"/>`);
+    for (const side of TABS[f.id] || []) {
+      p.push(`<polygon points="${poly(tabPoints(r, side))}" fill="#F4F2F8"/>`);
     }
   }
-  for (const f of FACES) {
-    const r = rectOf(f);
-    p.push(`<rect x="${q(r.x)}" y="${q(r.y)}" width="${q(r.w)}" height="${q(r.h)}" fill="none" stroke="#8A90A0" stroke-width="${q(0.5)}" stroke-dasharray="${q(2.2)} ${q(1.6)}"/>`);
-  }
+  // Fold lines: solid grey on shared face-face edges (once each) and tab bases
+  const line = (x1, y1, x2, y2, stroke, dash = '') =>
+    p.push(`<line x1="${q(x1)}" y1="${q(y1)}" x2="${q(x2)}" y2="${q(y2)}" stroke="${stroke}" stroke-width="${q(0.5)}"${dash}/>`);
   for (const f of FACES) {
     const r = rectOf(f);
     for (const [side, nb] of Object.entries(SIDES[f.id])) {
-      if (!nb || side === 'left' || side === 'top') continue;
-      const inset = 1.2;
-      if (side === 'right') {
-        p.push(`<line x1="${q(r.x + r.w - inset)}" y1="${q(r.y + inset)}" x2="${q(r.x + r.w - inset)}" y2="${q(r.y + r.h - inset)}" stroke="#A2A8B5" stroke-width="${q(0.45)}"/>`);
-      } else {
-        p.push(`<line x1="${q(r.x + inset)}" y1="${q(r.y + r.h - inset)}" x2="${q(r.x + r.w - inset)}" y2="${q(r.y + r.h - inset)}" stroke="#A2A8B5" stroke-width="${q(0.45)}"/>`);
-      }
+      if (!nb || f.id > nb) continue;
+      const [[x1, y1], [x2, y2]] = sidePoints(r, side);
+      line(x1, y1, x2, y2, '#A2A8B5');
+    }
+    for (const side of TABS[f.id] || []) {
+      const pts = tabPoints(r, side);
+      line(pts[0][0], pts[0][1], pts[3][0], pts[3][1], '#A2A8B5');
+    }
+  }
+  // Cut lines: dashed only on the outer silhouette (free sides + tab outer edges)
+  const dash = ` stroke-dasharray="${q(2.2)} ${q(1.6)}"`;
+  for (const f of FACES) {
+    const r = rectOf(f);
+    for (const [side, nb] of Object.entries(SIDES[f.id])) {
+      const hasTab = (TABS[f.id] || []).includes(side);
+      if (nb !== null || hasTab) continue;
+      const [[x1, y1], [x2, y2]] = sidePoints(r, side);
+      line(x1, y1, x2, y2, '#8A90A0', dash);
+    }
+    for (const side of TABS[f.id] || []) {
+      const pts = tabPoints(r, side);
+      p.push(`<polyline points="${poly(pts)}" fill="none" stroke="#8A90A0" stroke-width="${q(0.5)}"${dash}/>`);
     }
   }
   // PDFKit draws the baseline at top + ascender*size; SVG text sits on the
@@ -351,6 +462,7 @@ function buildPreview() {
   fs.writeFileSync(path.join(OUT, 'cubo-preview.png'), r.render().asPng());
 }
 
+validateTabs();
 buildPdf(outPdf);
 buildPreview();
 console.log('wrote', outPdf);
